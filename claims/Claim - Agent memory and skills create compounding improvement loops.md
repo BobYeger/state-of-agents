@@ -1,6 +1,21 @@
-# Claim - Agent Memory And Skills Create Compounding Improvement Loops
+---
+tags: [claims]
+updated: 2026-12-19
+---
 
-Agent systems improve when successful procedures, failed attempts, learned rules, and reusable strategies are captured as memory or skills and then evaluated before reuse. This turns one-off agent work into compounding procedural knowledge.
+# When do memory and skills improve later work?
+
+Experience compounds when later tasks benefit from retained material after accounting for regressions, stale advice and maintenance cost. A higher score after one edit is weak evidence for that claim.
+
+## Separate three kinds of improvement
+
+| What persists | Comparison | Interpretation |
+|---|---|---|
+| A lesson or skill | Compare no memory, the same lesson alone and a lesson linked to evidence. | [[sources/WikiTrace]] tests whether checking the original work helps. [[sources/SoMem]] shows why construction and retrieval both belong in the bill. |
+| A changed memory system | Rerun the unchanged version, then compare fixes and losses on the same questions across rounds. | [[sources/Where Self-Evolving Memory Systems Lose Their Gains]] finds enough variability to obscure many accepted gains. [[sources/MemRSI]] combines a memory bank, training and harness edits. |
+| A history of improvement attempts | Give the same starting harness to two optimizers and vary access to prior trials. | [[sources/Self-Improvement Memory]] finds a continuation benefit. [[sources/Waiting for Gödel]] asks whether the editor itself improves on shared targets. |
+
+For a transfer claim, reserve later tasks before proposing changes. [[sources/Continual AutoResearch]] illustrates why retaining a whole session and workspace is a different intervention from retrieving a skill. Use [[methods/self-improving code loops]] to test recursive claims.
 
 ## Supporting Sources
 

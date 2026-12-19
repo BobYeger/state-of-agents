@@ -34,6 +34,12 @@ MemCalib isolates [[concepts/memory use calibration]] after information is suppl
 | MemCalib | Fixed supplied-memory prompts across frontier models; training comparisons across three model families/scales | Rubric-guided LLM judge with human audits, including stress-stratified cases | Three evaluation seeds reported | Not standardized; includes neither live indexing nor retrieval |
 | SCLATE | Unmodified Claude Code, Hermes, and Codex configurations; native or external memory; coverage varies by benchmark | Inherited benchmark graders; inspect each adapter and protocol | Benchmark-specific; no shared aggregate run count | Simulated duration and wall-clock measurements; no standardized monetary memory-cost total |
 
+## Test whether a revision survives reuse
+
+Retain question identifiers across versions. Run the unchanged system more than once and record how many answers flip in each direction. For an edited version, record fixes, regressions, unchanged successes and unchanged failures on the same questions. Recheck previous repairs after subsequent edits. [[sources/Where Self-Evolving Memory Systems Lose Their Gains]] explains why a one-run net change can mislead.
+
+Keep the intervention explicit. [[sources/WikiTrace]] changes access to evidence. [[sources/SoMem]] also changes how history is organized. [[sources/MemRSI]] additionally trains a manager and evolves its harness. Compare at a declared number of future queries and include build, rewrite, training, search and answer costs. Track stale or unauthorized retrieval separately from answer quality.
+
 ## Result Intake Contract
 
 Every score added to this vault should carry the fields below. If a paper omits one, record `not_reported`; do not infer it from a model or provider default.

@@ -4,7 +4,15 @@ Multi-agent orchestration is the design of agent roles, routing, communication, 
 
 ## Improvement Claim
 
-Orchestration improves agent systems when it turns task structure into explicit roles, artifacts, routing rules, and stopping conditions. The best orchestration reduces ambiguity and coordination cost rather than multiplying participants.
+Start with the dependency that blocks delivery. If a worker can produce a checkable intermediate result while another proceeds independently, define the exchange and the acceptance test. Otherwise try a single owner with tools or skills first.
+
+## Choose the smallest useful exchange
+
+- **Cheap, reliable feedback.** Share an improved candidate with its test result. Compare against isolated attempts so the team gets credit only for what communication adds. [[sources/METR November 2026 Capability Update]] and [[sources/Anthropic Evidence from Scaling Agents]] answer different parts of this comparison.
+- **Expensive or subjective feedback.** Preserve independent proposals until an evaluator has seen the evidence. A team can otherwise converge on a bad proxy. [[sources/Anthropic Multi-Agent Governance]] supplies examples of copied mistakes.
+- **Tightly coupled reasoning.** Try a single loop that loads instructions on demand, as in [[sources/Anthropic Folding Subagents into the Main Loop]]. Split when independent context, authority or measurable throughput justifies it.
+
+Use the four arms in [[benchmarks/multi-agent benchmarks]] and report time to a fixed target alongside delivered quality at fixed spend.
 
 ## November 2026 Extension
 

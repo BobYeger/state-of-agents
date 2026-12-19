@@ -16,6 +16,12 @@ A valid skill artifact does not imply that an agent can use it reliably. [[sourc
 
 Across 79 real skills, 177 executable tasks, eight models, and two coding-agent harnesses, the strongest combined score is 0.613. Triggering and compliance fail independently, and both scores and model rankings move with the harness. Skill use should therefore be evaluated as a model–harness–skill configuration: retrieval-only tests miss procedural failures, while task-success-only tests can reward an agent that bypassed the governed procedure.
 
+## Distribution, execution and transfer
+
+[[sources/Anthropic Skills Repository]] and [[sources/OpenAI Skills Catalog]] provide examples of packaged procedures. [[sources/GitHub CLI Manage Agent Skills]] documents distribution. Evaluate discovery and execution separately, using a recurring job like the one in [[sources/OpenAI Using Skills for OSS Maintenance]].
+
+To study transfer, change the implementation while preserving the goal. [[sources/PolySkill]] separates those two parts. [[sources/Agentic Proposing]] combines reasoning skills to generate training trajectories, a different outcome from deploying those skills on future work. [[sources/Comprehensive Survey on Agent Skills]] maps the broader research. Check repeated performance and regressions using [[claims/Claim - Agent memory and skills create compounding improvement loops]].
+
 ## Key Sources
 
 - [[sources/Anthropic Agent Skills]]

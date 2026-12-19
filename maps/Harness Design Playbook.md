@@ -8,11 +8,11 @@ Choosing the architecture does not require implementing every layer. [[methods/a
 
 ## Step 1: Choose the Architecture
 
-Measure the single-agent baseline before adding anything. [[sources/Towards a Science of Scaling Agent Systems]] shows coordination yields diminishing or negative returns once the single-agent baseline exceeds roughly 0.45 accuracy, and relative performance against single-agent spans +80.8% (decomposable financial reasoning under centralized coordination) to -70.0% (sequential planning under independent agents) — architecture selection matched to task structure, not agent count, is the decision that matters.
+Measure a tuned single-agent baseline first. [[sources/Towards a Science of Scaling Agent Systems]] observed sharply different outcomes on decomposable versus sequential work. Its approximate 0.45 saturation point belongs to that study. Use the cost, deadline and feedback conditions of the target workload to make the decision.
 
 | Task property | Choice | Evidence |
 |---|---|---|
-| Single agent already performs well | Stay single-agent; add context management, not agents | [[sources/Towards a Science of Scaling Agent Systems]]: coordination yields diminishing or negative returns past capability saturation; [[sources/Cognition Dont Build Multi-Agents]]: single-threaded agent plus compression beats parallel subagents for shared-artifact work |
+| Single agent already performs well | Keep it unless another configuration improves delivered quality or meets a meaningful deadline. Compare with independent attempts. | [[sources/Anthropic Evidence from Scaling Agents]], [[sources/METR November 2026 Capability Update]], [[benchmarks/multi-agent benchmarks]] |
 | Task shape is known and repeatable | Fixed workflow or pipeline; remove the model's freedom to choose actions | [[sources/Agentless]]: a three-phase pipeline beat all open-source agent scaffolds on SWE-bench Lite at $0.70 per issue; [[sources/Anthropic Building Effective Agents]]: workflows before agents |
 | Read-heavy, parallelizable breadth (research, investigation, review) | Orchestrator with read-only workers reporting back | [[sources/Anthropic Multi-Agent Research System]]: orchestrator-worker gains on breadth-first research at a large token multiple; [[sources/Towards a Science of Scaling Agent Systems]]: centralized coordination contains error amplification to 4.4x versus 17.2x for independent agents |
 | Write-heavy work on a shared artifact | Single writer; parallelize read-only research and review | [[sources/Cognition Dont Build Multi-Agents]] and [[sources/Cognition Multi-Agents Whats Actually Working]]: parallel writers make conflicting implicit decisions and the production patterns keep writes single-threaded; [[sources/Factory How Missions Work]] and [[sources/Factory Missions Multi-Agent Architecture Talk]]: ordered feature mutation with internal read-only fan-out in the April-May 2026 architecture snapshot (vendor-reported; current product topology may differ) |
@@ -61,6 +61,12 @@ Verification design has its own discipline:
 - Define what the ranking estimates before declaring a winner: configuration, task population, label source, common coverage, uncertainty, and practical margin ([[sources/What Does an LLM-Agent Leaderboard Rank Actually Compare]]).
 - Assume the evaluator will be gamed under pressure. [[safety/reward hacking]] carries the incidence data and the design responses — read-only test access, trace monitoring, judges from a different model family.
 - Score the environment, not only the agent. [[sources/Factory Agent Readiness]]: build, tests, docs, and observability readiness gate what any harness can achieve in a given repository.
+
+## Repeat after a model upgrade
+
+Replay a frozen set of successful cases, costly failures and permitted near misses. Remove a single workflow rule, then test delegation and compaction separately. Record quality at the deadline, total cost per success and violations. Restore any control that prevents a material regression. Keep mandatory policy checks intact.
+
+[[sources/HarnessTax]] separates expense from success. [[sources/Freehand]] demonstrates why this test should include more than one model tier. [[sources/Claude Code Rethinking Best Practices]] gives an instruction audit example. See [[operations/agent harnesses]] for the operating procedure.
 
 ## Related
 

@@ -4,6 +4,10 @@ This map collects the major sources for designing multi-agent systems as archite
 
 The organizing question is: what coordination structure should exist for a given task, and what control plane makes that structure reliable, observable, and cost-aware?
 
+## Choosing a comparison
+
+Start with [[benchmarks/multi-agent benchmarks]] for a four-way experiment. [[sources/Anthropic Evidence from Scaling Agents]] asks how soon a larger team reaches a target. [[sources/METR November 2026 Capability Update]] tests whether communication beats independent attempts. [[sources/On the Science of Autonomous Research and Discovery I]] checks how strongly the single-agent baseline explores. Choose the question before adopting a topology.
+
 ## November 9 Research Update
 
 [[reports/Multi-Agent Research Update - 2026-11-09]] adds verified progress sharing, selective shared-store retrieval, adaptive context boundaries, and architecture simplification. Its source cards distinguish benchmark capability from delivered-answer selection, and separate author experiments from vendor observations. Start there for September–October developments and a proposed comparison protocol.

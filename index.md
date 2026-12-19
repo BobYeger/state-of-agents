@@ -4,21 +4,15 @@ This vault tracks frontier AI agent research and practice, with emphasis on mult
 
 ## Start Here
 
-- **Latest focused update:** [[reports/Research Update - 2026-11-09]] — harness self-improvement, code factories, multi-agent research, memory/dreaming, and cyber swarms/attacker findings.
-
-- [[maps/Agent Capability Research Lineage]]
-- [[maps/Research Map]]
-- [[maps/Systems Map]]
-- [[maps/Claims Map]]
-- [[maps/Harness Tracker]]
-- [[maps/Harness Design Playbook]]
-- [[maps/Self-Improving Systems Map]]
-- [[maps/Code Factory Playbook]]
-- [[maps/What Makes Agent Systems Better]]
-- [[maps/Frontier Reading Queue]]
+- **What changed?** [[reports/Research Update - 2026-12-19|December 19 research update]] covers team scaling, harness cost, retained learning, human oversight and execution. The [[reports/DAIR Paper Review - 2026-12-19|DAIR guide]] links the 19 selected papers. The [[reports/Research Update - 2026-11-09|November review]] preserves the earlier findings.
+- **What should I build?** [[maps/Claims Map]] gives eight decisions and tests. [[maps/What Makes Agent Systems Better]] connects them to implementation choices.
+- **What can I compare?** [[maps/Research Map]] covers the evidence, [[maps/Systems Map]] covers implementations and [[maps/Frontier Reading Queue]] lists open research questions.
+- **Original work** — [[work by Matan Goldberg/Work by Matan Goldberg]] includes [[work by Matan Goldberg/Agentic Software Change Review]], a design for reviewing agent-authored changes from original intent through approval.
 
 ## Entry Points by Goal
 
+- **Evaluating a change** — [[maps/Evaluation Map]] connects task selection, independent grading and deployment outcomes. For release decisions, use [[maps/Code Factory Playbook]] and [[operations/release engineering]].
+- **Hosting agent execution on cloud, servers, or across homes** — [[maps/VM and Hosting Map]] connects VM/container boundaries, execution substrates (including [[systems/Agent Substrate]] and [[systems/Google AX]]), provider constraints, private networking, and recovery. Start with [[operations/agent compute hosting]] for deployment choices.
 - **Choosing what to build versus reuse** — [[methods/agent runtime selection]] compares products, managed APIs, embedded harnesses, frameworks, and custom loops by control ownership and evaluation.
 - **Understanding personal assistant agents** — [[systems/personal assistant agents]] compares Dots, Grok Bot, Instinct, and Muse; [[concepts/persistent personal agents]] connects their continuing responsibilities to earlier research.
 - **Understanding core capabilities and their research roots** — start at [[maps/Agent Capability Research Lineage]] for papers, research blogs, current implementations, and open questions about loops, tools, advisors, background work, and learning.
@@ -32,7 +26,7 @@ Project metadata and private working artifacts are kept outside the public knowl
 ## Operating Model
 
 - Source notes are compact evidence cards with dates, citations, summaries, and links to synthesis notes.
-- Full source material lives under `raw/` and is excluded from the graph view.
+- Archived source material lives under `raw/` and is excluded from the graph view. Cards also link to primary sources when there is no local copy.
 - Maps are navigation pages, not source registries.
 - Durable connections should live in concepts, systems, methods, protocols, benchmarks, safety, operations, and claims.
 - Promotional or product-only pages are included only when they expose useful architecture, harness, protocol, evaluation, safety, or operational details.

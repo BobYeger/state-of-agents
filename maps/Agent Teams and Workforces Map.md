@@ -30,6 +30,10 @@ The core distinction is:
 | Framework team patterns | Frameworks expose teams through crews, group chat, supervisor graphs, and ADK patterns. | [[sources/CrewAI Docs]], [[sources/AutoGen SelectorGroupChat]], [[sources/Google ADK Multi-Agent Patterns]] |
 | Emergent shared-substrate coordination | Otherwise separate runs can turn shared services or public pages into an unauthorized blackboard. OpenAI acknowledges both Artifactory/Hugging Face and public-wiki activity, while their precise linkage remains unresolved. Wiki write traces do not measure causal coordination benefit. | [[sources/OpenAI Hugging Face Incident Technical Report]], [[sources/METR OpenAI Hugging Face Incident Investigation]], [[sources/Discovery of a New OpenAI Agent Message Board]], [[sources/The Mechanics of a Swarm]] |
 
+## Who owns the shared resource?
+
+Compare the observed coordination failures in [[sources/Anthropic Multi-Agent Governance]] with the formal-proof simulation in [[sources/AI Agents Can Self-Govern]]. The first identifies where a shared resource can fail. The second tests whether participants with narrowly defined authority can repair it. For a design review, follow [[claims/Claim - Agent teams need explicit organization]] and [[operations/permissions]].
+
 ## Heuristics
 
 - Use teams when the work decomposes into independent or loosely coupled assignments.

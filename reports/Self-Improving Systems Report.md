@@ -1,5 +1,8 @@
 # Self-Improving Systems Report: Evolution Loops, Selection Policies, and Trust Rails
 
+> [!info] [[reports/Research Update - 2026-12-19#Memory and self-improvement|December 19, 2026 extension]]
+> Separate a better target, reusable history and a better editor.
+
 > [!info] November 9, 2026 extension
 > Continue with [[reports/Harness Self-Improvement Update - 2026-11-09]], [[reports/Code Factories Update - 2026-11-09]], and [[reports/Memory and Dreaming Update - 2026-11-09]]. The synthesis below retains its original dated evidence base; [[reports/Research Update - 2026-11-09]] explains the new findings across these areas.
 

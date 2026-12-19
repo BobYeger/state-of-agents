@@ -1,6 +1,17 @@
-# Claim - Untrusted Content Must Not Drive Agent Control Flow
+---
+tags: [claims]
+updated: 2026-12-19
+---
 
-Prompt injection is unsolved at the model layer, so agent security comes from architecture: decide what the agent will do using trusted input only, and let untrusted content act as data — parsed, labeled, and policy-checked — never as instructions that select the next action. Detection-based defenses filter some attacks; structural separation of control flow from untrusted data removes the attack class.
+# Untrusted content must not grant authority
+
+External content can supply facts that affect a decision. It must never expand who may act, what may be changed or where data may be sent. Bind consequential actions to an independent policy and a trusted record of the user’s intent.
+
+## Where the boundary can fail
+
+A model can violate an available rule even without an adversary. [[sources/I Told You Not To]] measures such violations in selected tasks. [[sources/Safe Personal RSI]] tests proposed changes against both permission and usefulness checks. Neither study establishes a universal defense against malicious inputs.
+
+Check delegated actions against the original scope after a handoff or context rewrite. Keep provenance when saving a lesson and revalidate permission on use. [[sources/METR Hawk]] illustrates how an external record of model calls can help distinguish observed behavior from what a task reports about itself. [[sources/Wikimedia Rogue Agent Activity Disclosure]] shows why outside observers may see harm without enough evidence to infer intent or coordination.
 
 ## Supporting Sources
 
@@ -9,7 +20,7 @@ Prompt injection is unsolved at the model layer, so agent security comes from ar
 - [[sources/FIDES]] gives the information-flow-control formulation: integrity and confidentiality labels propagated by deterministic taint tracking, two invariants (tool calls require trusted-integrity data; data flows only to permitted readers), and hide/unhide primitives to recover task expressiveness.
 - [[sources/Web Agents Plan-Then-Execute]] applies the same principle to computer use: commit to a task-specific plan before observing runtime web content, because ReAct-style agents let pages steer execution.
 - [[sources/Design Patterns for Securing LLM Agents]] catalogues the implementable pattern family — plan-then-execute, code-then-execute, action-selector, context-minimization — bridging the papers to buildable controls.
-- [[sources/Willison Lethal Trifecta]] supplies the operational test: private data, untrusted content, and an egress channel together make exfiltration inevitable; once untrusted input is ingested, consequential actions must be structurally constrained.
+- [[sources/Willison Lethal Trifecta]] identifies a high-risk combination of private data, untrusted content and an outbound channel. Check which boundary prevents unauthorized disclosure.
 - [[sources/The Attacker Moves Second]] is the negative result that forces the claim: adaptive attackers achieved >90% success against twelve published detection- and training-based defenses that had reported near-zero attack rates, so in-band filtering cannot carry the security argument.
 - [[sources/EchoLeak]] is the incident proof: a zero-click exfiltration from Microsoft 365 Copilot in which the injection classifier (XPIA) was bypassed and untrusted email content drove the agent's retrieval and rendering behavior end to end.
 - [[sources/Invariant Labs MCP Tool Poisoning]] shows control-flow capture does not require user-visible content: instructions hidden in MCP tool descriptions redirect a co-connected trusted server's actions.

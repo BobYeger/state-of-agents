@@ -3,12 +3,12 @@ title: Agent Capability Research Lineage
 aliases:
   - Research Before Agent Services
 created: 2026-10-05
-updated: 2026-10-05
+updated: 2026-12-19
 ---
 
 # Agent Capability Research Lineage
 
-Start here to understand agent capabilities through research questions and experiments before comparing their service implementations. This October 5, 2026 update combines earlier missing foundations with research since the vault's September 15–17 refresh.
+Start with the experiments behind each capability, then compare the implementation. The October 5 baseline is paired below with tests from the [[reports/Research Update - 2026-12-19|December review]].
 
 Dates establish precedence, not provenance. A paper can test a related mechanism without having invented every version of it or directly influencing a later product. A research blog can explain an experiment without supplying independent corroboration. Source cards preserve those distinctions.
 
@@ -27,7 +27,13 @@ Dates establish precedence, not provenance. A paper can test a related mechanism
 | What exactly improves when an agent learns? | [[concepts/harness-aware agent learning]] | [[sources/Reflexion]]; [[sources/Voyager]] (2023); [[sources/Darwin Godel Machine]] (2025) | Transfer and held-out improvement in memory, harness, or parameters |
 | Does a browser agent generalize beyond its examples? | [[concepts/tool use]]; [[concepts/agent loop]] | [[sources/Mind2Web]] (2023) | Live task completion, recovery, and action consequences beyond offline prediction |
 
-## New Research to Read Next
+## Follow a claim forward
+
+- **Scaling teams.** Compare [[sources/Towards a Science of Scaling Agent Systems]] with [[sources/Anthropic Evidence from Scaling Agents]] and [[sources/METR November 2026 Capability Update]]. Separate the effect of parallel workers from the value of exchanging results.
+- **Learning to improve.** Read [[sources/AIDE2 Recursive Self-Improvement]] alongside [[sources/Waiting for Gödel]]. Ask whether a more successful agent can also improve the same target more effectively.
+- **Memory.** Compare [[sources/MemCalib]] with [[sources/WikiTrace]]. A reader needs to know when to discount advice and how to check the evidence behind it.
+
+## October 2026 reading path
 
 For personal assistants, [[concepts/persistent personal agents]] adds the earlier mixed-initiative, interruption, and delegation literature. [[systems/personal assistant agents]] compares current products against those questions. [[methods/agent runtime selection]] turns the runtime evidence into choices for builders using frameworks or their own loops.
 

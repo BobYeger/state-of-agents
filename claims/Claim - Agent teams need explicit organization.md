@@ -1,6 +1,19 @@
-# Claim - Agent teams need explicit organization
+---
+tags: [claims]
+updated: 2026-12-19
+---
 
-Agent teams improve systems only when team structure is explicit: roles, task ownership, communication, shared state, verification, stopping conditions, and human supervision.
+# Agent teams need explicit ownership and recovery rules
+
+Teams sharing mutable resources need a way to assign work, settle conflicts and reverse mistakes. Fixed job titles and a permanent manager are optional. A team can organize dynamically if members can discover who owns each decision.
+
+## Where organization matters
+
+[[sources/Parallel Agent Teams]] shows that small groups can cooperate without a manager on scored searches. [[sources/Anthropic Multi-Agent Governance]] documents different pressures in persistent work, including exhausted quotas, conflicting changes and mistaken claims copied between agents. A shared channel by itself resolves none of these.
+
+For each shared resource, name who can allocate it, challenge a change, reverse it and escalate a dispute. [[sources/AI Agents Can Self-Govern]] isolates a case where reporting failed and bounded peer enforcement succeeded. Humans supplied both the rules and a way to reopen a formal proof. In less checkable settings, keep disputed decisions reviewable.
+
+**Test the handoff.** Measure duplicate work, time to resolve conflicts and final dependency satisfaction. [[sources/AsynCodeBench]] provides a way to distinguish logical integration progress from elapsed time.
 
 ## Evidence
 

@@ -47,6 +47,14 @@ Agent-assisted incident response is distinct from investigating and disclosing a
 
 For an incident record, keep event, discovery, mitigation, and publication dates separate. Preserve observed actions and impact, model/runtime configuration, monitoring coverage, unresolved questions, and the evidence behind each explanation. Turn the supported failure mechanism into a regression case without treating a selected disclosure as a population rate. Responsible notification and disclosure also need owners; the investigating agent should not decide what it may publish.
 
+## Track remediation to the affected deployment
+
+A report, a validated problem, a proposed fix, a maintainer release and a verified deployment are separate events. For each event record the owner, affected version, date and evidence. Measure time to protection from the affected operator’s perspective.
+
+Compare the researcher accounts in [[sources/Calif PHP2Shell Research]] and [[sources/Wiz PHP2Shell Research]] with the maintainer’s [[sources/PHP Foundation October Security Release]]. They support different dates and outcomes. A decline in observed exposure cannot by itself identify how many operators installed a patch.
+
+[[sources/OpenAI Linux Vulnerability Pipeline]] counts proposed changes before downstream acceptance. [[sources/Cyber Attack Repair Comparisons]] requires preserved functionality when scoring a repair. Check that the service still works after the fix, and close the incident only against deployment evidence.
+
 ## Related
 
 - [[concepts/code factories]]

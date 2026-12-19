@@ -4,6 +4,9 @@ Use this as a navigation page for production agent runtimes. Source evidence sho
 
 ## Core Notes
 
+- [[maps/VM and Hosting Map]] — execution machines across cloud, dedicated servers, homes, and local Macs.
+- [[operations/agent compute hosting]]
+- [[operations/agent execution substrates]]
 - [[operations/agent infrastructure]]
 - [[operations/durable sessions]]
 - [[operations/worktree isolation]]
@@ -22,6 +25,8 @@ Use this as a navigation page for production agent runtimes. Source evidence sho
 
 ## Systems
 
+- [[systems/Agent Substrate]]
+- [[systems/Google AX]]
 - [[systems/Codex]]
 - [[systems/Cursor agents]]
 - [[systems/OpenAI Agents SDK]]

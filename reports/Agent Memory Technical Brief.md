@@ -1,5 +1,8 @@
 # Agent Memory Technical Brief
 
+> [!info] [[reports/Research Update - 2026-12-19#Memory and self-improvement|December 19, 2026 extension]]
+> Use the repeat-run protocol in [[benchmarks/agent memory benchmarks]] before accepting a rewrite.
+
 Date: 2026-09-17
 Scope: local graph only. Condensed from [[reports/Agent Memory Report]] as revised 2026-09-17, including lifelong transfer, skill maintenance, expert-governed knowledge updates, corrected public-wiki attribution, and self-generated unsafe compaction state. This is the shorter technical version of that report; it uses source terminology as labels and keeps direct excerpts short because verbatim quotation is limited. Text-only: figures live in the full report.
 
@@ -93,8 +96,8 @@ Builder rule from the sources: decide what must be exact, what can be summarized
 | Background memory | Trajectory memory | execution traces -> strategy/recovery/optimization tips | post-run reflection | medium/high with provenance | [[sources/Reflexion]], [[sources/Trajectory-Informed Memory Generation]], [[sources/Google ReasoningBank]] |
 | Procedural memory | Agent Skills | skill description -> loaded instructions/scripts/references/assets | skill match / explicit invocation | high if reviewed | [[sources/Agent Skills Specification]], [[sources/Anthropic Agent Skills]], [[sources/OpenAI Skills Docs]] |
 | Procedural memory | Learned rules / skill libraries / crystallized tools | feedback, demonstration, or reflection -> future rule, instruction, or callable tool | review feedback, RL, validation-gated edits, demonstration recording | varies | [[sources/Cursor Bugbot Learned Rules]], [[sources/SkillOpt]], [[sources/Metis]], [[sources/OpenAI Codex Record and Replay]], [[sources/SAGE Skill Library]], [[sources/SkillRL]], [[sources/Voyager]] |
-| Durable runtime | Durable state | workflow event -> explicit state/checkpoint/artifact pointer | every workflow transition | high | [[sources/Google ADK Durable Agents]], [[operations/durable sessions|operations/durable sessions]] |
-| Durable runtime | Execution-state tree memory | subgoal transitions -> hierarchical state tree (Grow, Compress, Maintain, Revise) | every subgoal transition | high | [[sources/MAGE Memory Execution State Management|MAGE]] |
+| Durable runtime | Durable state | workflow event -> explicit state/checkpoint/artifact pointer | every workflow transition | high | [[sources/Google ADK Durable Agents]], [[operations/durable sessions]] |
+| Durable runtime | Execution-state tree memory | subgoal transitions -> hierarchical state tree (Grow, Compress, Maintain, Revise) | every subgoal transition | high | [[sources/MAGE Memory Execution State Management\|MAGE]] |
 | Boundary reset | Handoff | current thread -> new goal + relevant files + prompt draft | thread becomes too long/meandering | high if editable | [[sources/Amp Handoff]], [[sources/Anthropic Effective Harnesses for Long-Running Agents]] |
 | Model/inference | Mementos / soft compression | reasoning blocks -> dense state summaries / soft prompts | during inference or trained compression | lower | [[sources/MEMENTO]], [[sources/Prompt Compression Survey]] |
 

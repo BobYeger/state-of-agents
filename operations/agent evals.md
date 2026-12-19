@@ -58,6 +58,15 @@ Three maintenance obligations come with the gate:
 
 Audit answer access separately from task validity. [[sources/SWE-Bench Pro Verified]] implements both leakage controls and targeted task repair; either can change scores in a different direction. Its v1 baseline percentage conflicts with its paired outcome counts, so this release supports an implementation pattern while requiring caution about the headline effect size.
 
+## Keep the check independent of the change
+
+1. Record the trusted revision of the tests, rules and fixtures. [[sources/Claude Code Verification Practice]] reads reviewer instructions from the base branch. Review a rule change separately before it can authorize a candidate.
+2. Log externally observed model calls separately from task-reported scores and summaries. [[sources/METR Hawk]] illustrates how the two can coexist in a single trace with different levels of trust.
+3. Replay the same examples across the old and new judge. Hold out current work and older cases separately. [[sources/AutoRefine]] shows why an aggregate can hide workflow drift.
+4. For a safety claim, identify the harm and score both harmful actions completed and legitimate tasks unnecessarily blocked. Vary the interaction over several turns. [[sources/Anthropic Building Strong Safety Evaluations]] gives the methodological basis.
+
+Test the review burden too. A focused critic can catch errors a producer missed ([[sources/Rethinking Verification in Agent Harnesses]]). Give each review step an incident class to catch and measure whether a cheaper check already catches it.
+
 ## Judge Calibration
 
 Wherever a gate's grader is an LLM judge, the judge is a measurement instrument with its own bias and variance; [[concepts/evaluator reliability]] is the full treatment. The operational minimum:

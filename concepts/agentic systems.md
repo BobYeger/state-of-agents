@@ -2,6 +2,10 @@
 
 Agentic systems are AI systems that repeatedly reason, act through tools or environments, observe outcomes, and adapt behavior over multiple steps.
 
+## From the early model to an implementation
+
+[[sources/Lilian Weng LLM Powered Autonomous Agents]] is an early guide to planning, memory and tools. In an implementation, follow [[concepts/agent loop]] to identify who decides what happens next. [[sources/LangGraph Architecture Audit]] illustrates why an application with many model calls can still be a fixed workflow. For introductory exercises use [[maps/Courses and Curricula Map]].
+
 ## Related
 
 - [[concepts/agent loop]]

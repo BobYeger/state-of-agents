@@ -2,6 +2,10 @@
 
 Multi-agent systems coordinate multiple agents through roles, communication channels, shared state, protocols, topologies, or market/social mechanisms.
 
+## Count the decision makers
+
+For each participant, identify the actions it can choose, its private state and the work it can initiate. Follow nested calls and dynamically created roles. Record the process or container boundary separately. [[sources/LangGraph Architecture Audit]] found both fixed workflows marketed as teams and real agents that were invisible in the outer graph. For a named product, distinguish what its framework permits from what the deployed configuration actually uses.
+
 ## Key Design Dimensions
 
 - Agents and roles

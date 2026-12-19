@@ -4,6 +4,10 @@ Context compaction is the practice of reducing or rewriting an agent's accumulat
 
 For agents, compaction is not just summarization. It is an architecture choice about what state stays in the active model context, what is replaced by summaries or placeholders, what is moved to memory, and what remains recoverable outside the context window.
 
+## Who initiates compression?
+
+Compare the same checkpoint with automatic compaction, a model-controlled context API and enough space for the uncompressed history where feasible. Record timing, the evidence the next action needs, input tokens and verified outcome. [[sources/Letting Models Manage Their Own Context]] found large gains at a tight budget for one model and regressions for some prompt and model combinations. Keep a recoverable copy of omitted evidence and reapply permissions outside the summary. [[sources/I Told You Not To]] shows why inspecting whether a rule survived cannot establish whether it was followed.
+
 ## Evaluation at the Compaction Boundary
 
 Compaction quality should be measured by what the agent can do next, not by whether a summary resembles the text it replaced. [[sources/Toward Reliable Context Compression for Long-Horizon Agents]] operationalizes this with TRACE: paired closed-loop continuations start from the same environment state with either the raw interaction update or its replacement summary, estimating the marginal blocked/error and repeated-call burden introduced at that boundary.

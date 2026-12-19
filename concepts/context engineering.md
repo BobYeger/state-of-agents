@@ -13,6 +13,15 @@ The premise of compaction, retrieval, and memory architecture is that filling a 
 
 The design consequences: relevant information should be selected and placed, not accumulated; token count is a cost the architecture should justify per token; and compaction is not merely a budget workaround but a quality intervention. Practitioner reports converge on the same conclusion from production — [[sources/Manus Context Engineering]] treats KV-cache hit rate as the top production metric, keeps a continuously rewritten plan file to recite goals into recent attention against mid-context drift, and uses restorable compression (drop page content, keep the URL) so truncation never destroys information irreversibly.
 
+## Which information is being lost?
+
+| Symptom | Intervention to test |
+|---|---|
+| An individual prompt is too large | Compress the input as in [[sources/LLMLingua]]. Recheck questions that require exact wording. |
+| The agent cannot tell what is consuming its window | Expose usage and recovery controls as in [[sources/VISTA Latent Context Managers]]. Compare against a fixed policy under the same growth pattern with [[sources/LOCA-bench]]. |
+| A resumed task forgets which steps succeeded | Store execution state, as in [[sources/MAGE Memory Execution State Management]]. Compare with topic-oriented consolidation in [[sources/Infini Memory]]. |
+| A fact was stored but never applied | Split retrieval and adherence from generation and hygiene, following [[sources/Letta Context-Bench V2]]. |
+
 ## Related
 
 - [[operations/durable sessions]]

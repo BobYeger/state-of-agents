@@ -4,7 +4,17 @@ Code factories, software factories, and agent factories are organization-level h
 
 The factory is bigger than a coding agent. It connects incoming signals, triage, specs, planning, implementation, tests, review, security, release, monitoring, and incident feedback into a repeatable system.
 
-For the latest research delta, see [[reports/Code Factories Update - 2026-11-09]]. The new operating distinction is between **more activity** and **more useful, lasting delivery**: measure both, because a factory can also generate its own work and alter its acceptance process.
+The [[reports/Code Factories Update - 2026-11-09]] asks how much work survives delivery. The [[reports/Research Update - 2026-12-19#Software delivery and review|December review]] follows the decisions behind those outcomes.
+
+## Follow a change through delivery
+
+Start with a request that someone outside the factory values. [[sources/Instant Software Factories]] illustrates why an agent-created backlog and changes to its own checks need separate accounting. [[sources/Cursor Projects and Agent SDK]] describes persistent coordination, but a completed workflow alone tells us little about the change’s value.
+
+- **Before approval**, identify the requirement, protected properties and evidence inspected by an independent reviewer. [[work by Matan Goldberg/Agentic Software Change Review]] gives a design for keeping those responsibilities distinct. [[sources/Claude Code Verification Practice]] provides a production example of independently sourced checks.
+- **During rollout**, compare outcomes against the existing service. [[sources/Anthropic Messages API Rust Migration]] shows how a high test pass rate can coexist with poor production parity.
+- **After release**, track reversions, fixes shipped in later changes and user-visible failures. [[sources/Claude Code Review Outcomes]] excludes fixes shipped separately from its revert series. Define the observation window before calculating success.
+
+A useful comparison outside engineering is [[sources/Coding Agents and Social Science Productivity]]. More project starts did not yield a detectable increase in papers submitted over six months. Pick a downstream outcome and retain its denominator.
 
 ## Relationship to Harness Engineering
 

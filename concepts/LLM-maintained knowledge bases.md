@@ -11,6 +11,12 @@ For this vault, the rule is:
 - Topic folders store synthesis and should own the durable conceptual connections.
 - Project metadata, inventories, crawl reports, and scripts stay outside the graph.
 
+## How to audit a maintained claim
+
+Keep a short conclusion, a link to the primary evidence, the scope of the test and a case that qualifies the conclusion. On revision, preserve the earlier dated account and change the current decision note. This lets a reader test a disputed detail without rebuilding the entire history.
+
+[[sources/WikiTrace]] tests following a lesson back to its underlying run. [[sources/SoMem]] gives the writer more control over how linked documents are organized. Measure questions answered correctly after a source changes, citations that still support the claim and the total cost of rebuilding or maintaining the collection. [[sources/Anthropic Components of Agent Memory]] gives a separate vendor experiment on search with a prepared wiki.
+
 ## Maintained Wiki vs Organizational Retrieval
 
 An LLM-maintained wiki is one form of organizational knowledge infrastructure, but not the only one. It creates durable synthesis pages whose summaries, claims, contradictions, and links can be inspected and improved over time. [[concepts/organizational knowledge systems|Federated organizational retrieval]] instead leaves authoritative work in systems such as chat, code, documents, tickets, and databases, continuously maintains query-ready derived indexes, and synthesizes an answer when a person or agent asks.

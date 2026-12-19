@@ -1,10 +1,10 @@
 # What Makes Agent Systems Better
 
-This map answers the positive version of [[claims/Claim - Coordination is a cost the task must justify]]: if agent count is not the main lever, what actually improves agent systems?
+Use [[maps/Claims Map]] to decide which change to test. This page connects each design choice to the methods and systems that implement it.
 
 ## Core Answer
 
-Agent systems get better when structure, runtime control, tools, context, memory, and feedback loops are designed around the task. The recurring pattern across the vault is not "add agents"; it is "shape the work so agents can act, observe, verify, and improve."
+Name the outcome first. A faster search, a cheaper run, a correct merged change and a skill that transfers to later work are different results. Compare each with the simplest credible alternative and report what got worse. [[reports/Research Update - 2026-12-19]] illustrates these trade-offs.
 
 ## Improvement Levers
 
@@ -16,7 +16,7 @@ Agent systems get better when structure, runtime control, tools, context, memory
 | Prompt, role, and topology search | Treat prompts, roles, and communication graph as design variables. | [[methods/topology optimization]], [[methods/agentic workflow search]] |
 | Scaling-compatible design | Prefer structures that improve with more compute, search, learning, traces, feedback, and experience. | [[concepts/scaling with computation]] |
 | Runtime routing and pruning | Route by task state, role, model cost, uncertainty, and observed redundancy. | [[methods/runtime routing]], [[sources/OpenRouter Fusion Beats Frontier]] |
-| Supervision and verification | Add monitors, critics, evaluators, stopping criteria, and repair loops. | [[claims/Claim - Runtime control and verification improve agent reliability]], [[methods/runtime supervision]] |
+| Supervision and verification | Target a known failure. Measure defects caught, false alarms, review time and downstream failures. | [[claims/Claim - Runtime control and verification improve agent reliability]], [[methods/runtime supervision]] |
 | Hook-based control | Run deterministic gates, validators, context injections, and continuation checks at lifecycle points in the agent loop. | [[methods/hook-based control]], [[sources/Claude Code Hooks]] |
 | Harness and context design | Make the loop, state, tools, approvals, compaction, and handoffs explicit. | [[claims/Claim - Harnesses tools and context are core agent performance levers]], [[operations/agent harnesses]] |
 | Loop engineering | Design how agents are re-entered over time: wake trigger, recurrence, durable state, verification, retry, escalation, stop policy, and human/product feedback cadence. | [[concepts/loop engineering]], [[sources/Claude Code Scheduled Tasks]], [[sources/Addy Osmani Loop Engineering]], [[sources/Andrew Ng Three Key Loops]], [[sources/Armin Ronacher The Coming Loop]] |
@@ -31,6 +31,10 @@ Agent systems get better when structure, runtime control, tools, context, memory
 | Human-in-the-loop control | Route ambiguous, risky, or high-authority actions to humans at the right time. | [[concepts/human-in-the-loop agents]], [[operations/permissions]] |
 
 ## First Reading Path
+
+Start with a question. Pair [[sources/HarnessTax]] with [[sources/Freehand]] for harness cost, [[sources/Anthropic Evidence from Scaling Agents]] with [[sources/METR November 2026 Capability Update]] for teams, or [[sources/Self-Improvement Memory]] with [[sources/Waiting for Gödel]] for learning. Follow [[maps/Claims Map]] for the design tests.
+
+### Earlier foundations
 
 1. [[sources/Anthropic Building Effective Agents]]
 2. [[sources/Anthropic Building Effective AI Agents eBook]]

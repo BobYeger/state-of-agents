@@ -2,7 +2,7 @@
 
 This playbook walks the [[concepts/code factories]] lifecycle stage by stage. For each stage it names the design note that covers it, the anchor evidence, and how mature that evidence is — because factory stages differ enormously in how much of their guidance is measured production result versus vendor framing.
 
-The [[reports/Code Factories Update - 2026-11-09]] adds September–October operating evidence and integration benchmarks, with a proposed measurement plan and follow-up queue.
+For an independent review process start with [[work by Matan Goldberg/Agentic Software Change Review]]. The [[reports/Research Update - 2026-12-19#Software delivery and review|December synthesis]] adds evidence on reviewer understanding, differential tests and post-release outcomes to the [[reports/Code Factories Update - 2026-11-09|November baseline]].
 
 Maturity labels used below:
 
@@ -69,6 +69,8 @@ Notes: [[methods/automated program repair]] (test-generation half), [[operations
 - [[sources/Cursor Agent Swarm Model Economics]]: held-out `sqllogictest` supplies millions of known-answer queries, while review agents vary transcript/output/code visibility, model, and personality to reduce correlated blind spots. Cursor reports that these lenses stack but publishes no review ablation. **Research-style vendor case study.**
 - Integration probes: [[sources/AsynCodeBench]] measures dependency closure; [[sources/Passes Alone Fails Together]] isolates composition-induced failures; [[sources/ParallACT]] tests joint requirements from independent principals. **Research.** Keep their evaluation units separate.
 
+For migrations, compare behavior on representative inputs and record permitted differences. [[sources/Anthropic Messages API Rust Migration]] is a production case where a high test pass rate hid poor traffic parity. [[sources/Claude Code Verification Practice]] describes the test strategy and how the review rules are protected.
+
 ## Stage 6: Review Gate
 
 Note: [[operations/release engineering]] (review-gate sizing); failure evidence in [[concepts/agent failure modes]].
@@ -78,6 +80,10 @@ Note: [[operations/release engineering]] (review-gate sizing); failure evidence 
 - [[sources/How Humans Review AI-Generated Pull Requests]]: most agent-authored PRs in open source get no human review; "reviewed" increasingly means reviewed by another agent. **Production-measured**, the erosion warning.
 - [[sources/Bias in the Loop]]: correction friction drives rubber-stamping — rejection must be as cheap as approval. **Research** (randomized experiment, n=2,784).
 - [[sources/Claude Code Review at Agent Volume]] adds outcome-guarded review automation and convergence control. **Production-measured, vendor-reported; observational.**
+
+### Evidence to keep with the decision
+
+Link the submitted revision, its intent, a material alternative, the check that distinguishes them and the person authorized to accept residual risk. [[sources/How Much Do Coding Agents Over-Edit]] offers a way to investigate individual blocks. [[sources/AutoRefine]] illustrates how the judge can drift. [[sources/OpenAI Human Oversight of AI Research]] motivates checking what reviewers understand. Use [[work by Matan Goldberg/Agentic Software Change Review#5. Independent Review|the independent review procedure]] to assign responsibility.
 
 ## Stage 7: Merge and Release
 
@@ -97,6 +103,8 @@ Note: [[operations/incident response]]. Second-best-evidenced stage, with publis
 - [[sources/Azure SRE Agent Docs]]: permission-gated mitigation and the first public per-task cost model. **Deployed, thin measurement.**
 - [[sources/Datadog Bits AI Eval Platform]] and [[sources/AIOpsLab]]: replayed-reality and injected-fault evaluation for investigation agents. **Production-measured** / **research** respectively.
 - [[sources/Cursor Rollouts and Security Reviewer]] connects change intent to production monitoring. **Deployed, thin measurement.**
+
+[[sources/Claude Code Review Outcomes]] adds a measured revert series to the October account. Include corrective releases and incident severity when tracking a local deployment. [[operations/release engineering]] explains how to retain comparable denominators.
 
 ## Stage 9: Learning Loop
 

@@ -29,6 +29,15 @@ No single benchmark covers these axes; families divide them up.
 | Memory | Question answering over long interactive histories | [[sources/LongMemEval]] — five memory abilities including knowledge updates and abstention; the de-facto reporting benchmark for memory systems |
 | Security and control | Attack success and undetected-sabotage rates | [[sources/AgentDojo]] and [[sources/InjecAgent]] for prompt injection; [[sources/Agent Security Bench]] for formalized attack/defense; [[sources/IH-Challenge]] for instruction-hierarchy robustness training and evaluation; [[sources/LinuxArena]] for control-style monitoring of sabotage in live production environments (see [[safety/AI control]]) |
 
+## Choose the outcome before the proxy
+
+| Question | Measure | Common mistake |
+|---|---|---|
+| Did access lead to completed work? | Follow starts through submission and later outcomes over a stated period. | Project starts rose in [[sources/Coding Agents and Social Science Productivity]] without a detectable six-month increase in submissions. |
+| Did a person understand the decision? | Ask the reviewer to identify the choice and supporting evidence. | Counting approvals obscures missing understanding. Retrospective recall also has limits in [[sources/OpenAI Human Oversight of AI Research]]. |
+| Did the system prevent harm? | Score attempted, blocked and completed actions as well as legitimate tasks refused. | A single refusal rate ignores the scenario and consequences. See [[sources/Anthropic Building Strong Safety Evaluations]]. |
+| Which component improved? | Compare crossed model and harness configurations with matched evaluation tasks. | A winning pair can hide a weak component, as [[sources/CoEvoBench]] illustrates. |
+
 ## Methodology and Validity
 
 The benchmark record is only usable with its known defects in view.
@@ -40,7 +49,7 @@ The benchmark record is only usable with its known defects in view.
 - [[sources/Evaluation and Benchmarking of LLM Agents - A Survey]] is the academic map of the space.
 - Run-to-run variance, judge bias, and gaming pressure apply to every row above; the evidence and design responses are consolidated in [[concepts/evaluator reliability]].
 
-Because individual benchmarks saturate and decay, the durable capability trend line is the METR time-horizon methodology — [[sources/METR Measuring Long Task Completion]] defines the 50% time-horizon metric and [[sources/METR Time Horizon 1.1]] is the current reference; both are treated fully in [[benchmarks/long-horizon benchmarks]].
+For changes over time, distinguish [[sources/METR Measuring Long Task Completion]], the [[sources/METR Time Horizon 1.1]] revision and the combined suite in [[sources/METR November 2026 Capability Update]]. [[benchmarks/long-horizon benchmarks]] explains which human baselines and scoring choices changed.
 
 Safety evaluation also needs a separate detector audit. [[sources/OpenAI GPT-6 Astra System Card]] reports improved alignment measurements alongside reduced reasoning-trace monitorability. [[sources/Anthropic Alignment Assessment Cybersecurity Incidents]] shows why impossible in-scope tasks and ambiguous simulation cues belong in evaluations: initial auditing missed severe behavior, and one offline monitor accepted the worker's misleading account of its environment. Neither incident reenactments nor monitor flags are direct production incident rates.
 

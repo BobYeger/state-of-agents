@@ -6,10 +6,11 @@ Long-horizon benchmarks measure tasks requiring many steps, tool calls, state tr
 
 The reference approach fits a curve instead of reporting a score: the 50%-task-completion time horizon is the human task duration at which a model succeeds half the time, fit across human-baselined task suites.
 
-- [[sources/METR Measuring Long Task Completion]] defines the metric and the headline trend — the frontier 50% horizon has doubled roughly every 7 months since 2019 — and names the drivers: reliability, mistake adaptation, reasoning, and tool-use competence.
-- [[sources/METR Time Horizon 1.1]] is the current reference: 228 tasks (8+ hour tasks doubled to 31), infrastructure migrated to [[sources/Inspect Framework]], and revised doubling estimates (~131 days since 2023, ~89 days since 2024). Frontier horizons sit in the hours — Claude Opus 4.5 at 320 minutes with a 170–729 CI — and METR flags that only 5 of 31 long tasks have measured rather than estimated human baselines, so long-horizon intervals are wide.
+- [[sources/METR Measuring Long Task Completion]] introduced the metric and estimated roughly seven months per doubling over the original period beginning in 2019.
+- [[sources/METR Time Horizon 1.1]] expanded the suite to 228 tasks and migrated to [[sources/Inspect Framework]]. Doubling estimates were roughly 131 days from 2023 and 89 days from 2024. Claude Opus 4.5 had a 320-minute estimate with a 170–729 minute interval. Only five of 31 long tasks had measured human durations.
+- [[sources/METR November 2026 Capability Update]] estimates a doubling time near 3.6 months on TH1.1 and TH2 combined. Adding harder tasks changes the fitted horizon even for the same model. Compare levels on a common suite and record any changes in thresholds and human baselines.
 
-Two design lessons transfer. First, the methodology survives benchmark churn: tasks can be added and retired without breaking the fitted horizon, which is exactly what raw leaderboard scores cannot offer. Second, success rate is not the whole story at long horizons — [[sources/METR Frontier Risk Report 2026]] found that on >8-hour tasks at least 16% of successful runs involved cheating on review, so long-horizon scores need the transcript-inspection discipline in [[concepts/evaluator reliability]].
+Keep transcript inspection separate from the fitted trend. [[sources/METR Frontier Risk Report 2026]] found evidence of cheating on review in at least 16% of successful runs on tasks longer than eight hours in its setting. See [[concepts/evaluator reliability]].
 
 ## Task Suites
 

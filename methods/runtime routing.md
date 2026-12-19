@@ -29,6 +29,10 @@ Routing improves agent systems by making participation conditional. Instead of e
 
 Role-aware routing is stronger than a flat difficulty router. [[sources/Think Big Search Small]] finds that hierarchical search benefits much more from scaling the delegator than the executor, [[sources/Claude Advisor Tool]] exposes the corresponding production pattern, and [[sources/Cursor Agent Swarm Model Economics]] reports similar quality with large spend differences across planner/worker mixes. A cheaper executor can call a stronger advisor or receive a frontier-produced task contract at planning, risk, or completion checkpoints. The important control is call timing — forcing a consult before the executor has gathered relevant context can erase the benefit.
 
+## Compare a routing decision with a fixed model
+
+[[sources/LangChain Harness Model Routing]] reports lower median cost per thread in a 973-thread experiment. Its merge-rate comparison was inconclusive. The router chose once at the start of a thread. Compare it with a mid-run handoff such as [[sources/AgentBaton]] only after including duplicated context, the cost of routing and the risk of a failed transfer. Define a tolerable loss in quality before claiming that a cheaper option is equivalent.
+
 ## Budget Controls
 
 - Route easy tasks to cheaper models or single-agent paths.

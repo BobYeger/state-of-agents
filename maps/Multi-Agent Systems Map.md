@@ -33,6 +33,10 @@ Use this as a navigation page, not a source registry. Start from the synthesis n
 - [[claims/Claim - Harnesses tools and context are core agent performance levers]]
 - [[claims/Claim - Agent memory and skills create compounding improvement loops]]
 
+## December 2026 reading path
+
+Use [[maps/MAS Orchestration and Architecture]] to choose a topology, [[maps/Agent Teams and Workforces Map]] to assign ownership and [[benchmarks/multi-agent benchmarks]] to measure communication against parallel search. The [[reports/Research Update - 2026-12-19#Agent teams|scaling synthesis]] explains which comparisons support which claims.
+
 ## June 2026 Anchors
 
 - [[sources/Do More Agents Help]]

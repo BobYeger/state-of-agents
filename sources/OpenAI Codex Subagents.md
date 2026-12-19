@@ -22,11 +22,18 @@ url: "https://developers.openai.com/codex/concepts/subagents"
 pdf_url: ""
 artifacts:
   - "raw/docs/openai-codex-subagents.md"
+accessed: 2026-12-19
 created: 2026-05-26
-updated: 2026-05-26
+updated: 2026-12-19
 ---
 
 # OpenAI Codex Subagents
+
+## Documentation check · December 19, 2026
+
+The [current subagent guide](https://learn.chatgpt.com/docs/agent-configuration/subagents) describes the feature as enabled by default in current Codex releases. Local delegation is triggered by an explicit request or applicable project or skill instructions. The parent collects results and the client exposes the worker threads. Trigger rules differ across clients. Availability does not imply use on every request.
+
+The separate [[sources/HarnessTax]] comparison describes tested configurations and workloads. It cannot establish the cost of every current release. The retained raw capture belongs to the earlier review.
 
 ## Summary
 

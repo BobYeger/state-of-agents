@@ -4,6 +4,10 @@ Agent infrastructure includes the runtime components that let agents act reliabl
 
 The infrastructure layer is where many agent improvements become real: the same model can behave differently depending on its tools, state, sandbox, traces, memory, and recovery path.
 
+## Execution Machines and Hosting
+
+The machine layer has its own decisions: cloud versus physical hosting, guest isolation, private access, credential boundaries, and recoverability. Start at [[maps/VM and Hosting Map]] and [[operations/agent compute hosting]] for the source-backed decision path covering cloud VMs, dedicated servers, home hosts, and multiple homes.
+
 ## Durable Execution
 
 Durable execution is a neutral infrastructure category — not one vendor's product — for making agent loops survive crashes, rate limits, and long waits without re-running completed steps or re-spending tokens. The shared mechanism is a persisted record of completed steps that a restarted process replays to resume where it stopped. The category currently spans two architectural stances:
@@ -14,6 +18,8 @@ Durable execution is a neutral infrastructure category — not one vendor's prod
 The stances trade restructuring cost against runtime guarantees; both vendors' comparisons are adversarial positioning, so evaluate against your own loop shape. Two neutral results anchor the category. [[sources/You Cannot Have Exactly-Once Delivery]] is the classic constraint: task pickup across queues and agent fleets must be designed at-least-once plus idempotent, because exactly-once delivery is impossible at the delivery layer. [[sources/Atomix]] names what replay alone does not solve — partial tool side effects, losing-branch residue, stale writes, irreversible sends — and prototypes transactional tool use that gates irreversible effects until conflicting work settles. Durable execution recovers the loop; effect semantics for the tools remain the designer's problem. See [[operations/durable sessions]] and [[operations/harness fault tolerance]] for the session- and harness-level views.
 
 ## Kubernetes-Native Runtimes
+
+A further layer separates execution identity from worker lifetime: [[systems/Agent Substrate]] provides actor hosting, while [[systems/Google AX]] declares tasks over it. [[operations/agent execution substrates]] explains these ownership boundaries and the version-specific implementation limits.
 
 A parallel track makes the agent a first-class cluster workload rather than a process inside someone's cloud:
 

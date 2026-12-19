@@ -2,7 +2,14 @@
 
 Use this as a navigation page for evaluation, benchmark families, and eval tooling. Source evidence should be reached through the benchmark notes.
 
-Agent evaluation is one of the main mechanisms for making agent systems better: it turns tool use, autonomy, recovery, cost, and safety behavior into something that can be compared and improved.
+Choose the unit being evaluated before comparing scores. [[reports/Research Update - 2026-12-19]] shows why time, cost, retained repairs and reviewer understanding can disagree.
+
+## Start with the comparison
+
+- **Parallelism or collaboration** — [[benchmarks/multi-agent benchmarks]] separates worker count from communication.
+- **Progress or measurement drift** — [[benchmarks/long-horizon benchmarks]] tracks changes in METR suites, and [[concepts/evaluator reliability]] covers time-split judge tests.
+- **Task evidence or platform observation** — [[operations/agent evals]] connects [[sources/METR Hawk]] to evaluator independence and protected rules.
+- **Risk or simple refusal** — [[sources/Anthropic Building Strong Safety Evaluations]] and [[benchmarks/agent evaluation]] connect intended behavior to actual outcomes.
 
 ## Core Notes
 

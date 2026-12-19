@@ -1,6 +1,19 @@
-# Claim - Agent Systems Improve When Structure Matches The Task
+---
+tags: [claims]
+updated: 2026-12-19
+---
 
-Agent systems improve when the decomposition, roles, communication topology, and coordination protocol match the task. Multi-agent systems are most defensible when the work is broad, parallelizable, context-heavy, or benefits from specialized roles.
+# Match the architecture to the task
+
+Choose the simplest arrangement that can both produce and **select** a good answer. Branching is promising when work can proceed independently and a reliable test can compare candidates. Keep strongly coupled decisions together when splitting the work would require workers to continually reconstruct each other’s state.
+
+## How to choose
+
+- **One changing artifact.** Keep a single writer or define an explicit integration step. [[sources/Passes Alone Fails Together]] shows why a patch can pass alone and fail in combination. The large difference between mined and constructed cases matters when estimating frequency.
+- **Many checkable alternatives.** Try independent attempts and then several cooperating groups. [[sources/Parallel Agent Teams]] finds value in preserving diversity across groups when a verifier can choose the result. Count selection failures on tasks where that verifier is absent.
+- **One tightly coupled reasoning path.** [[sources/Anthropic Folding Subagents into the Main Loop]] offers a production design example of folding specialist behavior into one loop and loading skills when needed. Measure the resulting context pressure and cost of handoffs.
+
+Inspect actual decision points before assigning a label. [[sources/LangGraph Architecture Audit]] found that about two thirds of sampled projects were workflows or single-agent applications. Graph nodes and containers are poor substitutes for counting autonomous decision makers.
 
 ## The Design Rule
 

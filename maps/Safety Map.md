@@ -2,7 +2,9 @@
 
 Use this as a navigation page for agent safety, security, and robustness. Source evidence should be reached through the linked safety notes.
 
-Latest review: [[reports/Cyber Swarms and Attacker Findings - 2026-11-09]] separates malicious deployments, rogue fleets and swarms, monitoring findings, and vulnerability-research pipelines. October disclosures retain their actual event dates and attribution limits.
+For the December review, start with [[claims/Claim - Untrusted content must not drive agent control flow]], [[operations/permissions]] and [[sources/Anthropic Building Strong Safety Evaluations]].
+
+[[reports/Cyber Swarms and Attacker Findings - 2026-11-09]] separates malicious deployments, rogue fleets and swarms, monitoring findings, and vulnerability-research pipelines. October disclosures retain their actual event dates and attribution limits.
 
 ## Core Notes
 

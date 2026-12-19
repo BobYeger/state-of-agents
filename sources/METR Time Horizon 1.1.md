@@ -21,7 +21,7 @@ pdf_url: ""
 artifacts:
   - "raw/reports/metr-time-horizon-1.1.md"
 created: 2026-07-03
-updated: 2026-07-05
+updated: 2026-12-19
 ---
 
 # Time Horizon 1.1
@@ -49,5 +49,5 @@ updated: 2026-07-05
 ## Notes
 
 - Canonical URL: https://metr.org/blog/2026-1-29-time-horizon-1-1/
-- Supersedes the 2025 paper's since-2023 doubling estimate; the vault should quote TH1.1 numbers for post-2023 trend claims.
+- The TH1.1 estimates revised the original study. [[sources/METR November 2026 Capability Update]] later combined a TH1.1 subset with TH2. Preserve the suite and time range when comparing trends.
 - Wide CIs on frontier-model horizons (e.g. Opus 4.5's 170-729 min) mean point estimates should be reported with intervals.

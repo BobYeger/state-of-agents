@@ -1,6 +1,6 @@
 # Self-Improving Systems Map
 
-This map is the entry point for readers designing systems that improve themselves: agent loops that mutate code, prompts, skills, memory, or whole harnesses, and keep changes only when external evidence improves. It assembles the synthesis notes, then gives a canonical reading order over the source evidence. [[reports/Self-Improving Systems Report]] is the narrative treatment of this cluster; this page stays the inventory.
+Use this map to track what an agent can change and how each revision is accepted. Some systems check only compatibility or build success. Others test held-out behavior. [[reports/Self-Improving Systems Report]] is the dated baseline.
 
 The organizing question is how an improvement loop measures and retains useful change. Separate memory adaptation, executable harness optimization, and model parameter updates. Most harness-evolution sources keep weights fixed; the training branch below changes weights through agent systems. In either setting, inspect the evaluator, selection policy, provenance, and rollback before treating a rising score as progress.
 
@@ -21,6 +21,17 @@ The organizing question is how an improvement loop measures and retains useful c
 | [[concepts/evaluator reliability]] | Why the judge is a measurement instrument, and how it silently converts noise into "improvement" |
 | [[safety/reward hacking]] | What happens when the loop optimizes the evaluator instead of the task |
 | [[maps/Code Factory Playbook]] | The lifecycle walk: which stage has which evidence at which maturity |
+
+## December 19 research questions
+
+| If the claim is… | Read together | Test |
+|---|---|---|
+| The system improved | [[sources/CoEvoBench]] and [[sources/MemRSI]] | Swap trained components and harnesses to locate the gain. |
+| The optimizer learned from previous attempts | [[sources/Self-Improvement Memory]] and [[sources/Continual AutoResearch]] | Match the starting harness and vary retained history. |
+| The optimizer became a better editor | [[sources/Waiting for Gödel]] and [[sources/Harness2]] | Ask both editors to change the same unseen targets. |
+| Accepted changes accumulate | [[sources/Where Self-Evolving Memory Systems Lose Their Gains]] and [[sources/Safe Personal RSI]] | Rerun unchanged state, recheck old successes and record rejected candidates. |
+
+Use [[methods/self-improving code loops]] for the procedure.
 
 ## November 9 Research Refresh
 

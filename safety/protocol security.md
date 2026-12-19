@@ -28,6 +28,10 @@ The 2026 identity stack is converging on short-lived, workload-style credentials
 
 Design rule of thumb: identity answers "which agent, for whom, with what standing"; supply-chain controls answer "is what the agent is about to execute the thing that was reviewed." Both are required — a perfectly authenticated agent running a rug-pulled server is still compromised.
 
+## Audit the handoff
+
+[[sources/MESA]] models communication channels as separate places to concentrate review. For each high-impact handoff, trace sender identity, the authorized action and what the receiver is allowed to do with the message. [[sources/MasDrift]] motivates checking whether restrictions survive a change of participant. Recheck on resumed sessions as well as fresh ones.
+
 ## Related
 
 - [[protocols/A2A]]

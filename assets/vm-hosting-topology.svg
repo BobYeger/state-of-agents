@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" role="img" aria-labelledby="title description">
+  <title id="title">Independent VM hosts across homes and cloud</title>
+  <desc id="description">VM hosts in Home A and Home B, and optional cloud workers, connect through permitted private network routes. Backup transfers go to an offsite repository. Connectivity and backups do not imply automatic VM failover.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4c6b88"/></marker>
+  </defs>
+  <rect width="780" height="290" rx="16" fill="#f7f9fc"/>
+  <g fill="none" stroke="#91a6ba" stroke-width="2">
+    <path d="M224 59 H252 V135 H290"/>
+    <path d="M224 135 H290"/>
+    <path d="M224 211 H252 V135"/>
+    <path d="M486 135 H548" stroke="#4c6b88" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#fff" stroke="#cfdae5" stroke-width="1.5">
+    <rect x="24" y="28" width="200" height="62" rx="10"/>
+    <rect x="24" y="104" width="200" height="62" rx="10"/>
+    <rect x="24" y="180" width="200" height="62" rx="10" stroke-dasharray="5 4"/>
+    <rect x="290" y="93" width="196" height="84" rx="10" fill="#eaf1f9"/>
+    <rect x="550" y="93" width="206" height="84" rx="10" fill="#edf6f1" stroke="#c4ded0"/>
+  </g>
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#1b334b">
+    <g font-size="16" font-weight="600">
+      <text x="124" y="54">Home A</text><text x="124" y="130">Home B</text><text x="124" y="206">Cloud workers</text>
+      <text x="388" y="128">Private network</text><text x="653" y="128">Offsite backups</text>
+    </g>
+    <g font-size="13" fill="#50677d">
+      <text x="124" y="75">Independent VM host</text><text x="124" y="151">Independent VM host</text><text x="124" y="227">Optional capacity</text>
+      <text x="388" y="150">Permitted routes only</text><text x="653" y="150">Retained recovery copies</text>
+      <text x="517" y="119" font-size="11">Transfer</text>
+      <text x="390" y="272">Private connectivity and backups are separate from automatic failover.</text>
+    </g>
+  </g>
+</svg>

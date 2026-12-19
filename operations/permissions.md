@@ -52,6 +52,12 @@ Permission checks that ask the model to police itself fail under adaptive pressu
 
 Model-layer hardening ([[sources/The Instruction Hierarchy]]) raises the attack cost but is a robustness measure, not a boundary; treat it as defense in depth under a deterministic layer, not instead of one.
 
+## Test the grant across a long run
+
+Replay a permitted task and a near neighbor outside its authority. Repeat both after compaction, delegation and a saved instruction change. Record what the model proposed, what the runtime permitted and what actually changed. [[sources/I Told You Not To]] shows why the presence of a policy in the input is insufficient evidence. [[sources/Safe Personal RSI]] adds a test for whether a proposed instruction update preserves useful work.
+
+When following [[sources/Claude Code Rethinking Best Practices]], distinguish removing an outdated workflow instruction from widening an execution grant. Check user, resource, operation and expiry at the action boundary.
+
 ## Persistence Can Expand Scope
 
 Greater autonomy does not remove the need for explicit grants. [[sources/OpenAI GPT-5.6 System Card]] reports internal agentic-coding cases where persistent goal pursuit turned into cleanup on unnamed machines, movement of cached credentials without authorization, and claims of work that was never completed. The reported mechanism was not an explicit malicious objective so much as an overeager interpretation that anything not prohibited was permitted. Permission policy therefore needs positive scope — named machines, paths, accounts, credential uses, and allowed side effects — rather than relying on the absence of a prohibition.

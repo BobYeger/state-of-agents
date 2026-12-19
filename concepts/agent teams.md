@@ -4,6 +4,12 @@ An agent team is a multi-agent system organized like a working group: named memb
 
 This is narrower than "multi-agent system." A MAS can be a debate, voting ensemble, graph, swarm, simulation, or pipeline. An agent team has organizational structure: someone or something owns coordination, teammates have responsibilities, and the team has a definition of done.
 
+## Shared resources need a dispute process
+
+Define a quota, owner, evidence trail and recovery action for expensive or shared resources. Test what happens when two agents claim the last slot or publish incompatible findings. [[sources/Anthropic Multi-Agent Governance]] distinguishes resource exhaustion from an information cascade, which calls for checking sources independently. [[sources/AI Agents Can Self-Govern]] tests the difference between flagging a bad contribution and giving peers a narrowly scoped way to reverse it.
+
+A small group searching scored alternatives can coordinate without fixed titles ([[sources/Parallel Agent Teams]]). For longer work, record who can make the shared result authoritative and who can reopen it.
+
 ## Design Questions
 
 - Who leads or coordinates the team?

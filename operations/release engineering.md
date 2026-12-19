@@ -35,6 +35,12 @@ reviewed PR -> merge queue -> build -> canary population -> progressive rollout 
 
 **Read DORA metrics as backpressure, not as a scoreboard.** Throughput metrics (deployment frequency, lead time) measure what the factory's generation stages produce; stability metrics (change failure rate, time to restore) measure what its verification stages catch. When stability degrades, the correct response is to slow intake or raise gates, not to ship faster. [[sources/DORA ROI of AI-assisted Software Development]] names the expected transient: a J-curve where verification overhead and downstream absorption of increased code volume depress delivery metrics before they improve — a factory that panics during the dip and removes gates converts the dip into instability.
 
+## Validate an automated review policy
+
+For a replacement service, specify which production differences are allowed and measure parity on representative traffic. [[sources/Anthropic Messages API Rust Migration]] shows why a green suite can miss common discrepancies. For a policy change, compare like risk tiers before and after adoption, including the case mix and the number of changes actually exposed.
+
+Record a baseline, follow-up window, alert owner and permitted response. [[sources/Cursor Rollouts and Security Reviewer]] distinguishes a monitoring plan, a paused rollout and a proposed revert. [[sources/Claude Code Review Outcomes]] gives absolute revert rates. Count later corrective changes separately so changes in repair style cannot masquerade as better prevention.
+
 ## Deployment Rollback Is Not Candidate Rollback
 
 A factory runs more than one kind of revert, and conflating them causes category errors in gate design.

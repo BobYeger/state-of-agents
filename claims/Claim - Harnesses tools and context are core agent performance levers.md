@@ -1,6 +1,19 @@
-# Claim - Harnesses Tools And Context Are Core Agent Performance Levers
+---
+tags: [claims]
+updated: 2026-12-19
+---
 
-Agent systems improve when the harness, tools, and context are engineered as carefully as the model prompt. The useful unit is the full loop: prompt assembly, tool contracts, observations, state, approvals, compaction, execution environment, and recovery.
+# Harness choices affect cost, capability and control differently
+
+The same harness feature can help one model solve a task, add only cost for another and remain essential to enforcing an operator’s policy. Evaluate these outcomes separately.
+
+## Which parts should survive a model upgrade?
+
+[[sources/HarnessTax]] finds larger differences in cost than in success for many fixed-model comparisons. [[sources/Freehand]] shows that handing more workflow decisions to the model can change success too, with the direction reversing for less capable models in one comparison. [[sources/Factory Droid 1.0 Frontier Harness]] illustrates a similar trade-off for a small feature, adding line numbers.
+
+1. On matched tasks, remove one reminder, reviewer or mandatory decomposition at a time. Keep permissions, isolation and acceptance criteria fixed.
+2. Record actual attempts, resubmitted context, tool waiting, retries, human review and **cost per accepted result**. Include failed runs. Keep critical failures visible separately.
+3. Restore an optional step when it prevents a material failure or improves delivery enough to justify its cost. [[sources/Anthropic Unhobbling Agent Harnesses]] supplies two cases worth reproducing. [[maps/Harness Tracker]] separates product capabilities from experiments.
 
 ## Supporting Sources
 

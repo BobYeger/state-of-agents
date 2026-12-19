@@ -4,7 +4,7 @@ aliases:
   - "Runtime tool discovery"
 tags:
   - agents/tools
-updated: 2026-10-05
+updated: 2026-12-19
 ---
 
 # Dynamic Tool Discovery
@@ -40,6 +40,10 @@ The sequence below records earlier experiments and later implementations. It doe
 | [[sources/Claude Mid-Conversation Tool Definitions]] (September 22, 2026) | Can a conversation acquire new definitions without rewriting its cached prefix? | API contract for mutation and MCP listing pinning, not retrieval-quality evidence |
 
 [[sources/Anthropic Advanced Tool Use]] provides the complementary deferred-loading implementation: selecting what to reveal from a catalog is different from the newer ability to define something not present at session start. [[concepts/programmatic tool calling]] addresses how selected operations execute together.
+
+## Who vouches for a capability?
+
+[[sources/Google Agentic Resource Discovery]] concerns advertising and finding resources. [[sources/Linguistic Firewall]] examines routing based on capability tests. A listing and a successful test support different claims. Validate the selected tool’s identity and authority at execution, and track which version supplied the result.
 
 ## What to Measure
 

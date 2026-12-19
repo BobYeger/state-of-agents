@@ -8,6 +8,14 @@ This is separate from a framework. A framework defines agent structure; a harnes
 
 Harnesses improve agent systems by making the loop inspectable and recoverable: context, tools, observations, approvals, state, compaction, and handoff are engineered instead of left implicit.
 
+## Retest the defaults after a model change
+
+Build a small suite of real completions, earlier failures and permission-sensitive cases. Keep tools and evaluation criteria fixed. Remove one redundant instruction or compulsory review step, rerun the old configuration as a control, then repeat across the models actually deployed. [[sources/Claude Code Rethinking Best Practices]] suggests where to look. [[sources/Anthropic Unhobbling Agent Harnesses]] supplies examples of unnecessary work.
+
+Distinguish **cost per call**, **calls per attempt** and **attempts per accepted result**. [[sources/HarnessTax]] shows why repeated tool definitions and history matter. [[sources/Freehand]] shows that a model allowed to make more workflow decisions can gain or lose accuracy depending on model strength. [[sources/HarnessMM]] combines retained harness settings with runtime decision reuse, so measure these savings separately.
+
+Keep recovery and external policy checks intact. A cheaper path that bypasses an approval, loses evidence or changes the completion test is a different contract.
+
 ## Tracker
 
 - [[maps/Harness Tracker]]
@@ -148,6 +156,15 @@ Harnesses improve agent systems by making the loop inspectable and recoverable: 
 - [[sources/Factory 2.0 Software Factory]] — the harness embedded in an end-to-end, agent-native SDLC loop.
 - [[sources/Microsoft Agentic Platform Agent Factory]] — enterprise factory framing: lifecycle, governance, operational metrics.
 - [[sources/Microsoft Spec-Driven AI-Native Engineering]] — durable specs as the source of truth agent work is validated against.
+
+## Where the loop actually runs
+
+Read the interface, process and permission boundary separately. The dated implementation cards support different checks.
+
+- **One engine behind several clients.** [[sources/Cline Harness]] describes a shared engine. [[sources/OpenCode Harness]] separates the terminal interface from its server. Identify the process that owns the continuing session.
+- **Local extensibility.** [[sources/Goose Agent]] and [[sources/Pi Agent Harness Repository]] illustrate why the host and extension permissions matter alongside the visible tool list.
+- **Which release was tested?** [[sources/Kiro CLI]] separates a preview engine from the stable line. [[sources/Google Antigravity CLI Transition]] records a client transition. Keep the exact engine, account conditions and date with comparisons.
+- **Delegated work.** [[sources/GitHub Agent HQ Claude and Codex]] describes assignment through a common control surface. [[sources/Factory Missions Multi-Agent Architecture Talk]] describes responsibilities within a run. These are separate parts of the system.
 
 ## Related
 

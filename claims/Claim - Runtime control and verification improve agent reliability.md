@@ -1,6 +1,18 @@
-# Claim - Runtime Control And Verification Improve Agent Reliability
+---
+tags: [claims]
+updated: 2026-12-19
+---
 
-Agent systems improve when runtime behavior is supervised, pruned, verified, and stopped deliberately. Reliability comes less from adding more agents and more from controlling when agents speak, when they are silenced, how outputs are checked, and how failure is detected.
+# Verification helps when it can detect and stop the relevant failure
+
+A useful check observes evidence the producer could miss, has authority to change the outcome and costs less than the failures it prevents. Count false alarms and delayed delivery alongside defects caught.
+
+## Choose a check by failure mode
+
+- **Unnoticed errors.** [[sources/Rethinking Verification in Agent Harnesses]] reports gains from independent critics on selected coding tasks. [[sources/Anthropic Unhobbling Agent Harnesses]] saw extra cost without an accuracy gain from checking every call in a toy setting. Test placement and frequency.
+- **A changing standard.** [[sources/AutoRefine]] improved agreement on recent changes but lost ground on older ones. Hold out examples by workflow version. Protect the acceptance rule, as in [[sources/Claude Code Verification Practice]].
+- **Rubber-stamping.** [[sources/OpenAI Human Oversight of AI Research]] measures whether researchers can identify decisions their agents made. Ask reviewers which material choice changed, what evidence justified it and what would trigger rollback.
+- **Delayed damage.** [[sources/Claude Code Review Outcomes]] gives a production series for reverts. Include fixes shipped separately and incidents in the follow-up window.
 
 ## Supporting Sources
 

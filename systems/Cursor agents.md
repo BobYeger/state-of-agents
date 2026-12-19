@@ -14,6 +14,12 @@ Two design commitments carry through from the 2.x era into 3.x: isolation as the
 
 Cursor's July 2026 SQLite experiment makes the research harness more concrete. The architecture is a centralized recursive planner-worker tree, not a decentralized peer swarm: frontier planners own design and decomposition, faster workers execute bounded leaves, and a purpose-built VCS mediates collisions. In Cursor's vendor-run old/new comparison, conflicts, code sprawl, and commit churn fell sharply under the new harness, while planner-worker model mixes produced similar reported quality at very different costs ([[sources/Cursor Agent Swarm Model Economics]]). The result is a boundary case—a massive greenfield build with millions of held-out known-answer queries—and should not override the single-writer default for ordinary shared-codebase work.
 
+## Who coordinates work after the editor closes?
+
+[[sources/Cursor Projects and Agent SDK]] describes two distinct points of control. Projects coordinates continuing work across assignments. The SDK lets a developer define and host agent behavior. [[sources/Cursor Rollouts and Security Reviewer]] extends the evidence trail beyond the merge. Check separately who assigned a task, who could change code and who could act on a production signal.
+
+For the planner and worker design, use [[sources/Cursor Self-Driving Codebases]] as the written account. [[sources/Self-Driving Codebases Long-Running Async Agents Talk]] is a supplementary lead with no reviewed transcript. Its explanation for long-run divergence remains a hypothesis.
+
 ## Design Pattern
 
 - Run many coding agents in parallel when the work can be decomposed.

@@ -1,6 +1,21 @@
-# Claim - Coordination Is a Cost the Task Must Justify
+---
+tags: [claims]
+updated: 2026-12-19
+---
 
-Every agent added to a system buys coverage, diversity, parallelism, or specialization at a measurable price: communication overhead, coordination failures, error propagation, cost, latency, and emergent social effects. Production multi-agent systems are normal in 2026; the design decision is matching coordination spend to task structure, and the costs now have numbers.
+# When is coordination worth paying for?
+
+A deadline can justify more workers even when total resource use rises. Communication earns its cost only when exchanging discoveries improves what the team delivers beyond what independent attempts could produce for the same budget.
+
+## What the comparisons establish
+
+| Decision | Evidence | Boundary |
+|---|---|---|
+| Buy time with a larger team | [[sources/Anthropic Evidence from Scaling Agents]] reports about 10× faster progress to a late target at 1.14× output tokens for 100 versus 10 agents. | The early target was more expensive in tokens. Neither comparison prices every resource. |
+| Pay for communication | [[sources/METR November 2026 Capability Update]] found sharing most useful with fast, checkable feedback. | If teams invent their own proxy they can amplify the same mistake. |
+| Spend the budget on more independent attempts | [[sources/On the Science of Autonomous Research and Discovery I]] tests a tuned single search and tracks distinct ideas. | Poor exploration in the baseline can exaggerate the benefit of a team. |
+
+**Decision test.** Use [[benchmarks/multi-agent benchmarks]] to compare a tuned single agent, isolated attempts and a communicating team. If the team only beats the single agent, the evidence supports parallelism but leaves the value of communication unresolved.
 
 ## Supporting Sources
 
@@ -29,7 +44,7 @@ Every agent added to a system buys coverage, diversity, parallelism, or speciali
 
 ## Current Synthesis
 
-A task justifies coordination spend when it has breadth, decomposability, independent context, or role specialization; the measured thresholds and architecture-selection evidence live in [[methods/multi-agent orchestration]] and [[methods/topology optimization]]. The design toolkit that makes the spend pay: task-contingent orchestration, topology search, runtime supervision, dropout/routing, explicit verification, strong harnesses, tool contracts, and reusable memory/skills rather than fixed agent teams.
+Retain a more expensive topology when it meets a meaningful deadline, raises delivered quality or lowers failure risk enough to cover its added cost. Repeat the comparison after a model change or when verification becomes slower. See [[methods/multi-agent orchestration]] and [[methods/topology optimization]].
 
 For what makes the spend productive, start with the "What Makes Agent Systems Better" map.
 

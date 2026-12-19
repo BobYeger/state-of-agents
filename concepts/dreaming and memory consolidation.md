@@ -39,6 +39,12 @@ Consolidation can rewrite the store in place or write to a fresh target. [[sourc
 
 [[sources/Complementary Memory Curation and Consolidation]] measures an accuracy–compression trade-off, not a universal consolidation gain. [[sources/MemProbe]] motivates testing historical facts and source attribution separately from current-value accuracy. For a candidate rewrite, compare the same agent and future tasks against the original bank; record regressions, total compute, and the procedure for reverting the active revision.
 
+## Preserve the ability to check a rewrite
+
+A summary should retain a path to the observation that justified it. [[sources/WikiTrace]] links advice to the run behind it. [[sources/SoMem]] lets the writer organize linked documents. [[sources/Prime Agent]] distinguishes the active context from persistent kernels and explicitly retained state. Record which state actually survives session closure.
+
+Before promoting a rewrite, rerun the unchanged store, score the same questions on both versions and retain a list of newly wrong answers for later checks. [[sources/Where Self-Evolving Memory Systems Lose Their Gains]] shows why a net improvement alone can conceal a loss. See [[benchmarks/agent memory benchmarks]] for the comparison.
+
 ## Failure Modes
 
 - Consolidating garbage: consolidation generalizes whatever is in the store, including poisoned or overfit entries, and gives it the authority of a curated lesson. A review gate before consolidated memory reaches high-authority use is the control.

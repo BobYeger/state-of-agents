@@ -1,6 +1,6 @@
 # Research Map
 
-Latest focused sweep: [[reports/Research Update - 2026-11-09]] covers harness self-improvement, code factories, multi-agent research, memory/dreaming, and cyber swarms/attacker findings, with primary-source evidence and ranked follow-up experiments.
+Start with [[reports/Research Update - 2026-12-19|the December 19 review]] for changes to the eight claims and [[reports/DAIR Paper Review - 2026-12-19|the paper guide]] for the 19 selected papers. [[reports/Research Update - 2026-11-09|November’s review]] preserves the previous evidence and open questions.
 
 ## Organizing Questions
 
@@ -43,5 +43,6 @@ Latest focused sweep: [[reports/Research Update - 2026-11-09]] covers harness se
 - [[maps/Evaluation Map]]
 - [[maps/Safety Map]]
 - [[maps/Production Infrastructure Map]]
+- [[maps/VM and Hosting Map]]
 - [[maps/Builder Ecosystem Map]]
 - [[maps/Courses and Curricula Map]]

@@ -1,8 +1,16 @@
 # Self-Improving Code Loops
 
-Self-improving code loops are agent loops where the mutable artifact is executable code or an executable procedure, and the loop keeps changes only after external evidence improves.
+A self-improving code loop proposes changes to code or procedures that future attempts can execute. What the loop retains depends on its acceptance rule. Verify the resulting behavior before calling the change an improvement.
 
 This is a narrower pattern than [[concepts/loop engineering]]. A scheduled loop can simply rerun a prompt. A self-improving code loop mutates something that future runs will execute: an agent scaffold, harness, tool, workflow, algorithm, skill, or research codebase.
+
+## Three tests for a recursive claim
+
+1. **Better target.** Freeze the evaluator and compare the original and revised artifacts on later tasks. Record which successes disappear. [[sources/CoEvoBench]] swaps model and harness components to probe which changes matter.
+2. **Useful history.** Continue from the same harness, once with the optimizer’s record of rejected and accepted edits and once without it. Match rounds and attempts, then price memory operations. [[sources/Self-Improvement Memory]] tests this comparison. [[sources/Continual AutoResearch]] retains a broader workspace, so it measures a different intervention.
+3. **Better editor.** Have each editor independently revise the same held-out targets under equal budgets and access to history. Score resulting targets and count tokens per edit separately. [[sources/Waiting for Gödel]] shows why higher validation scores do not settle this question.
+
+Document the exact acceptance rule. [[sources/Exo]] can activate a buildable change and [[sources/EMMA]] can retain a compatible edit after an unsuccessful rerun. [[sources/Safe Personal RSI]] tests both utility and risk. [[sources/MemRSI]] requires further training and validation before retaining a policy and harness together. These designs admit changes on different evidence.
 
 ## Pattern
 

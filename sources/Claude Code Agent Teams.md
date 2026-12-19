@@ -22,11 +22,18 @@ url: "https://code.claude.com/docs/en/agent-teams"
 pdf_url: ""
 artifacts:
   - "raw/docs/claude-code-agent-teams.md"
+accessed: 2026-12-19
 created: 2026-05-26
-updated: 2026-08-24
+updated: 2026-12-19
 ---
 
 # Claude Code Agent Teams
+
+## Documentation check · December 19, 2026
+
+The [Agent Teams guide](https://code.claude.com/docs/en/agent-teams) still labels teams experimental and disabled by default. The interactive lead can coordinate teammates through direct messages and a shared task list. Non-interactive print mode, including Agent SDK sessions, runs a named subagent as an ordinary subagent. The guide calls out limits on session resumption, task coordination and shutdown.
+
+This check covers the team feature. [[sources/Claude Code Rethinking Best Practices]] covers the broader operating workflow. The raw capture below preserves the earlier review.
 
 ## Summary
 
@@ -59,4 +66,4 @@ updated: 2026-08-24
 
 - Canonical URL: https://code.claude.com/docs/en/agent-teams
 - Publication date basis: accessed_living_docs_no_visible_publication_date.
-- The living docs describe Agent Teams as of Claude Code v2.1.178 and explicitly route independent-session messaging to the separate cross-session feature.
+- The August snapshot describes Agent Teams as of Claude Code v2.1.178 and explicitly route independent-session messaging to the separate cross-session feature.

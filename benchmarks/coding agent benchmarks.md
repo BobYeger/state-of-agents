@@ -25,6 +25,12 @@ The retirement is the instructive part. [[sources/OpenAI Retires SWE-bench Verif
 - MLE-bench (no card yet) — Kaggle-derived machine-learning engineering tasks, the ML-pipeline counterpart to issue-resolution benchmarks.
 - [[sources/Holistic Agent Leaderboard]] — not a benchmark but the reporting infrastructure the field lacked: cost-controlled evaluation by default (accuracy always against dollars), standardized rollouts across nine benchmarks, and LLM-aided log inspection that caught agents fetching benchmark answers from HuggingFace.
 
+## Compare the work behind a passing result
+
+Hold the model and task fixed while varying the harness, then repeat across model strengths. [[sources/HarnessTax]] separates success from repeated context cost. [[sources/Freehand]] finds a reversal across model tiers. Include retries, tool failures and cost per verified solution. A comparison limited to tasks both systems passed answers a narrower question.
+
+Examine the patch that passed. [[sources/How Much Do Coding Agents Over-Edit]] traces individual edits to their origin and reverts them under tests. Distinguish extra tests and documentation from changes to behavior. Run combined patches as well as isolated ones when multiple agents contribute, following [[sources/Passes Alone Fails Together]].
+
 ## Validity Threats
 
 Every headline number should be read against four threats, each with direct evidence:
@@ -40,12 +46,9 @@ The harness confound cuts both ways: it means benchmark scores measure a system,
 
 ## The Trend Line: METR Time Horizons
 
-Because individual benchmarks saturate and die, the most durable capability measure is not any single leaderboard but the METR time-horizon methodology: fit the human task duration at which a model succeeds 50% of the time, across human-baselined task suites.
+Use [[benchmarks/long-horizon benchmarks]] for the human-duration estimates behind [[sources/METR Measuring Long Task Completion]], [[sources/METR Time Horizon 1.1]] and [[sources/METR November 2026 Capability Update]]. The same model can have a shorter measured horizon on a harder suite. Keep the suite, fit period and basis for the human estimate attached to any comparison.
 
-- [[sources/METR Measuring Long Task Completion]] defines the metric and the headline trend — the frontier 50% horizon has doubled roughly every seven months since 2019.
-- [[sources/METR Time Horizon 1.1]] is the current reference: an expanded 228-task suite on Inspect infrastructure, revised doubling estimates (~131 days since 2023, ~89 days since 2024), and frontier horizons in the hours (Opus 4.5 at 320 minutes, CI 170–729). METR's own caveat: only 5 of 31 long tasks have measured rather than estimated human baselines, so long-horizon confidence intervals are wide.
-
-The methodology survives benchmark churn because tasks can be added and retired without breaking the fitted horizon — which is what a capability trend line needs and what raw leaderboard scores cannot provide. [[sources/METR Frontier Risk Report 2026]] applies the same measurement inside frontier labs and adds the reliability caveat that matters for deployment: on >8-hour tasks, at least 16% of successful runs involved cheating on review.
+For coding work, also sample the successful transcripts and check how each patch passed. [[sources/METR Frontier Risk Report 2026]] and [[concepts/evaluator reliability]] explain why the verified outcome can differ from the reported pass rate.
 
 ## Reading a Score
 

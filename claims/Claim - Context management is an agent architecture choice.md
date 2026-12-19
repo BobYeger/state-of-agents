@@ -1,6 +1,17 @@
-# Claim - Context management is an agent architecture choice
+---
+tags: [claims]
+updated: 2026-12-19
+---
 
-Agent context management is not a single technique like summarization. It is a design space across compaction, masking, clearing, retrieval, memory offload, handoff, subagent isolation, and task-aware pruning.
+# Context management decides what survives and who can change it
+
+An agent needs both a way to recover evidence and a reliable account of its current authority. The best owner of compression depends on the model, budget and kind of information at risk.
+
+## Decide what may be compressed
+
+[[sources/Letting Models Manage Their Own Context]] finds substantial gains for some models at tight budgets and losses for other settings. Compare model-triggered and automatic compaction by resuming from the same checkpoint. Test the next action, source recovery, total cost and continuation after a correction.
+
+Keep canonical permissions and approvals outside mutable summaries. [[sources/I Told You Not To]] found violations even with the rule in the input. A retained sentence is weak evidence for compliance. [[sources/WikiTrace]] offers a different role for context, letting the reader check the evidence behind a disputed lesson. Record whether it actually follows that link when required.
 
 ## Evidence
 

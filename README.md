@@ -4,22 +4,24 @@ Public Obsidian vault for tracking the state of AI agents: papers, articles, pro
 
 ## How To Read
 
-Start with the [November 9 research update](reports/Research%20Update%20-%202026-11-09.md) for the latest focused sweep of harness self-improvement, code factories, multi-agent research, memory/dreaming, and cyber swarms/attacker findings.
+Read the [December 19 research update](reports/Research%20Update%20-%202026-12-19.md) for the latest findings on agent teams, harness cost, memory, self-improvement and human review. The [DAIR reading guide](reports/DAIR%20Paper%20Review%20-%202026-12-19.md) covers 19 selected papers. The [November update](reports/Research%20Update%20-%202026-11-09.md) preserves the earlier findings.
 
-Start with [the vault index](index.md), then use the broad navigation maps:
+Use [the vault index](index.md) to choose a question or open one of the main maps.
 
 - [Research Map](maps/Research%20Map.md)
 - [Systems Map](maps/Systems%20Map.md)
 - [Claims Map](maps/Claims%20Map.md)
 - [Frontier Reading Queue](maps/Frontier%20Reading%20Queue.md)
 
-For design work and deeper synthesis, use the goal-scoped paths:
+For design work, choose a topic below.
 
-- **Core capabilities and research before services:** [Agent Capability Research Lineage](maps/Agent%20Capability%20Research%20Lineage.md) connects mechanisms to early experiments, research blogs, current implementations, and unresolved questions.
-- **Harnesses:** [Harness Design Playbook](maps/Harness%20Design%20Playbook.md), [Harness Tracker](maps/Harness%20Tracker.md), and [Harness Engineering Report](reports/Harness%20Engineering%20Report.md)
-- **Multi-agent systems and cross-session communication:** [MAS Orchestration and Architecture](maps/MAS%20Orchestration%20and%20Architecture.md), [Agent Teams and Workforces Map](maps/Agent%20Teams%20and%20Workforces%20Map.md), and [Multi Agent Report](reports/Multi%20Agent%20Report.md)
-- **Memory and context:** [Context Management Map](maps/Context%20Management%20Map.md), [Agent Memory Report](reports/Agent%20Memory%20Report.md), and [Agent Memory Technical Brief](reports/Agent%20Memory%20Technical%20Brief.md)
-- **Self-improving systems:** [Self-Improving Systems Map](maps/Self-Improving%20Systems%20Map.md), [Code Factory Playbook](maps/Code%20Factory%20Playbook.md), and [Self-Improving Systems Report](reports/Self-Improving%20Systems%20Report.md)
+- **Original research and design** — [Work by Matan Goldberg](work%20by%20Matan%20Goldberg/Work%20by%20Matan%20Goldberg.md) includes [Agentic Software Change Review](work%20by%20Matan%20Goldberg/Agentic%20Software%20Change%20Review.md), a review process for checking a change against its intent, evidence and long-term costs.
+- **VMs and hosting** — [VM and Hosting Map](maps/VM%20and%20Hosting%20Map.md) connects execution hosts across cloud, dedicated servers, homes, and local Macs to isolation, networking, and recovery.
+- **Core capabilities and research before services** — [Agent Capability Research Lineage](maps/Agent%20Capability%20Research%20Lineage.md) connects mechanisms to early experiments, research blogs, current implementations, and unresolved questions.
+- **Harnesses** — [Harness Design Playbook](maps/Harness%20Design%20Playbook.md), [Harness Tracker](maps/Harness%20Tracker.md), and [Harness Engineering Report](reports/Harness%20Engineering%20Report.md)
+- **Multi-agent systems and cross-session communication** — [MAS Orchestration and Architecture](maps/MAS%20Orchestration%20and%20Architecture.md), [Agent Teams and Workforces Map](maps/Agent%20Teams%20and%20Workforces%20Map.md), and [Multi Agent Report](reports/Multi%20Agent%20Report.md)
+- **Memory and context** — [Context Management Map](maps/Context%20Management%20Map.md), [Agent Memory Report](reports/Agent%20Memory%20Report.md), and [Agent Memory Technical Brief](reports/Agent%20Memory%20Technical%20Brief.md)
+- **Self-improving systems** — [Self-Improving Systems Map](maps/Self-Improving%20Systems%20Map.md), [Code Factory Playbook](maps/Code%20Factory%20Playbook.md), and [Self-Improving Systems Report](reports/Self-Improving%20Systems%20Report.md)
 
 The vault is organized around durable synthesis notes. `sources/` contains compact evidence cards with dates, citations, summaries, and links into the conceptual graph. `raw/` contains downloaded source material and is intentionally excluded from graph exploration.
 

@@ -8,6 +8,10 @@ The key problem is credit assignment. Multi-agent workflows have roles, turns, c
 
 Learning improves multi-agent systems when it assigns credit to roles, turns, interaction policies, and reusable trajectories. The useful target is not only a better final answer; it is a better collaboration policy.
 
+## Locate the change
+
+[[sources/GBC AgentChord]] uses influence estimates to decide which prompts to revise. [[sources/Anthropic Automated Alignment Researchers]] instead has research agents propose training methods for a target model. Name which participant changed, which objective stayed fixed and which examples were reserved for testing. For changes to the editor itself, use [[methods/self-improving code loops]].
+
 ## Learning Targets
 
 - Role-specific policies and prompts.

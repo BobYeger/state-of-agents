@@ -8,6 +8,10 @@ This node is a routing hub. Individual framework source notes stay in the source
 
 [[methods/agent runtime selection|Agent runtime selection]] distinguishes an existing agent product, a managed harness API, an embedded harness SDK, an orchestration framework, and a custom loop. These choices can compose: a framework can run a durable business workflow while a managed agent performs one bounded task. Choose using the actual workload, required control points, permission and state ownership, recovery behavior, and total cost per accepted outcome. Packaged harnesses change which runtime code a builder needs to own; they do not eliminate application integration or make a working framework obsolete.
 
+## Inspect a running design
+
+Trace who chooses the next action. [[sources/AutoGen SelectorGroupChat]] gives one example of model-selected turns. [[sources/MAS-Lab]] separates a specification from execution and observation. In an actual application, inspect nested decision points before calling it a team. [[sources/LangGraph Architecture Audit]] and [[sources/n8n Agentic Workflows Study]] examine different public samples, so keep each sample’s denominator with its findings.
+
 ## Current Anchors
 
 - [[sources/LangGraph Docs]]

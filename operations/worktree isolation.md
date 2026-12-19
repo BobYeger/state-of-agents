@@ -11,6 +11,10 @@ This is not a security sandbox. A worktree is a filesystem and Git isolation pri
 - A human can compare competing patches, keep one, discard another, or hand a task back into the local checkout for manual inspection.
 - Agent subteams can use worktrees as context and file isolation while coordination happens through a harness, issue tracker, or lead agent.
 
+## Check what stays shared
+
+[[sources/Git Worktrees for Agents - Evolution and Vendor Approaches]] compares worktree and remote-machine designs. Test concurrent edits against a common base, then run the combined result before merging. [[sources/Passes Alone Fails Together]] demonstrates why a clean checkout cannot establish semantic compatibility. For a fork that also needs live process state, see [[operations/agent execution substrates]].
+
 ## Failure Modes
 
 - Worktrees can accumulate disk usage through duplicate dependencies, build caches, and generated artifacts.

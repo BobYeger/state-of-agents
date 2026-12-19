@@ -21,11 +21,18 @@ url: "https://github.com/earendil-works/pi/tree/main/packages/coding-agent"
 pdf_url: ""
 artifacts:
   - "raw/repositories/pi-coding-agent-readme.md"
+accessed: 2026-12-19
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2026-12-19
 ---
 
 # Pi Agent Harness Repository
+
+## Documentation check · December 19, 2026
+
+The [package README](https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/README.md) describes extensions, skills and packages. The default package omits subagents and plan mode. [Sessions](https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/sessions.md) preserve a tree of entries. The active branch supplies model history, and compaction leaves the original entries available.
+
+[Extensions](https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/extensions.md) can intercept tool calls. The [security guide](https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/security.md) explains that these extensions run with the invoking account’s permissions. Use an external boundary when the task demands isolation. [[sources/HarnessTax]] describes its own four-tool test configuration. These living documents do not establish an original release date.
 
 ## Summary
 

@@ -48,6 +48,12 @@ Its SWE-bench analysis leaves most close top-ten comparisons unresolved under it
 
 The evaluation protocol also determines what behavior is observable. [[sources/Mind2Web]] supplies correct prior actions for each independent prediction, so its whole-task metric does not establish live recovery. [[sources/Does Learning to Predict the World Help Agents Act]] shows why improved task scores need controlled mechanism tests: prediction accuracy, single-attempt success, and repeated-attempt coverage can move differently.
 
+## Calibrate against a changing workflow
+
+Separate examples used to tune a prompt, examples used to choose among prompts and an untouched test set. Split the test by workflow version. In [[sources/AutoRefine]], the independent current-workflow test contained 17 changes. Pooling it with the 26 selection examples would overstate independent coverage. The old judge performed better on the older workflow.
+
+Recheck what the label means. A merge records a workflow decision. For correctness, add independent execution or expert review. For safety, define the harm, test permitted uses alongside prohibited ones and report the costs of both errors. See [[sources/Anthropic Building Strong Safety Evaluations]].
+
 ## Multi-Judge Consensus
 
 Aggregating multiple judges helps only under conditions that usually fail in practice.

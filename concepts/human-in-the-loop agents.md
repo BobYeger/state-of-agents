@@ -6,6 +6,12 @@ The useful pattern is calibrated intervention. Humans should not be asked for ev
 
 Human-in-the-loop agents explicitly involve users in planning, approval, correction, monitoring, or handoff. How much authority the agent holds between those touchpoints — and how that authority grows or shrinks with track record — is the subject of [[concepts/graduated autonomy]].
 
+## Verify understanding at the point of approval
+
+For a consequential change, ask the owner to identify the decision, the alternative rejected, the evidence considered and the first sign that should cause a reversal. Preserve the answer with the version approved. A later sample can test whether that account remains reconstructable.
+
+[[sources/OpenAI Human Oversight of AI Research]] found gaps in retrospective knowledge even for high-importance decisions. [[sources/Claude Code Review Outcomes]] counts participation at merge time. The two measurements answer different questions. [[work by Matan Goldberg/Agentic Software Change Review]] separates the person or agent producing a change from the reviewer judging its intent and consequences.
+
 ## Improvement Levers
 
 - Ask humans at planning boundaries, not only after failure.

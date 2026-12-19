@@ -1,12 +1,16 @@
 # Courses and Curricula Map
 
-This map tracks public course pages, learning paths, and open curricula relevant to agents. It intentionally stores public outlines and repositories only; gated videos and private notebooks are not mirrored.
+These public syllabi and repositories are learning resources. Use the linked topic notes for evaluated results and design trade-offs. Gated materials are outside the archive.
 
 ## Agent Skills
+
+Compare packaging and actual use in [[concepts/agent skills]].
 
 - [[sources/Agent Skills with Anthropic Course]]
 
 ## Protocols
+
+Check current interoperability and trust boundaries in [[maps/Protocols Map]].
 
 - [[sources/MCP Course Anthropic]]
 - [[sources/A2A Course]]
@@ -14,6 +18,8 @@ This map tracks public course pages, learning paths, and open curricula relevant
 - [[sources/Hugging Face MCP Course]]
 
 ## Frameworks and Multi-Agent Systems
+
+Use [[systems/agent frameworks and orchestration libraries]] to check which parts a framework owns.
 
 - [[sources/AI Agents in LangGraph Course]]
 - [[sources/AutoGen Course]]
@@ -26,6 +32,8 @@ This map tracks public course pages, learning paths, and open curricula relevant
 - [[sources/Google ADK Skills Path]]
 
 ## Harnesses and Coding Agents
+
+For product version and evidence limits, use [[maps/Harness Tracker]].
 
 - [[sources/Claude Code Course]]
 - [[sources/OpenAI Academy Agentic Workflows]]

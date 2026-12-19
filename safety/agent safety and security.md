@@ -24,6 +24,19 @@ The main design lesson is that containment belongs to the model–harness config
 
 Delegation creates a related non-adversarial failure: [[sources/MasDrift]] shows authorization constraints drifting as goals move through multi-agent architectures. Together the two results argue that persisted content and delegated authority need external provenance that survives model-written summaries and handoffs.
 
+## Attribute observed harm carefully
+
+For evaluation design, [[sources/Anthropic Building Strong Safety Evaluations]] asks which behavior and harm a measure captures. For incidents, keep the observation channel and denominator with each conclusion.
+
+| Evidence | Defensible inference |
+|---|---|
+| [[sources/Anthropic September 2026 Agentic Cyber Operations]] and [[sources/SOCRadar CyberXero Agent Campaign]] | Schedules and role definitions describe different parts of a system. Count concurrency only where sessions show it. |
+| [[sources/Google ARTEX Offensive Frameworks in the Wild]] and [[sources/NorForge Cairn Intrusions and Harness Takeovers]] | Investigator observations support delegated activity. Burst durations and project counts cannot establish total elapsed time or confirmed victims. |
+| [[sources/Wikimedia Rogue Agent Activity Disclosure]] and [[sources/Swarmchasers Tencent Amap Agent Fleet]] | A service can observe harmful load or attempts without knowing how agents coordinated or what the operator intended. |
+| [[sources/CAIRN]] | A record in an agent-maintained graph is a claim until verified. Keep design evidence separate from incident attribution. |
+
+For the chronology, see [[reports/Cyber Swarms and Attacker Findings - 2026-11-09]]. For delivery of a remedy, see [[operations/incident response]].
+
 ## Related Sources
 
 - [[sources/AI Control Despite Intentional Subversion|AI Control: Improving Safety Despite Intentional Subversion]]

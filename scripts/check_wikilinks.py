@@ -11,7 +11,8 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-WIKILINK_RE = re.compile(r"!?\[\[([^\]|#]+)(?:[|#][^\]]*)?\]\]")
+# In Markdown tables Obsidian requires an escaped separator: [[target\|alias]].
+WIKILINK_RE = re.compile(r"!?\[\[([^\]|#]+?)(?:(?:\\?\||#)[^\]]*)?\]\]")
 DEFAULT_IGNORES = (".git", ".claude", ".code-diagram", "node_modules", "talk")
 
 

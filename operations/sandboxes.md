@@ -38,6 +38,9 @@ Useful control points:
 
 ## Related
 
+- [[operations/VM isolation architecture]]
+- [[operations/VM security and networking]]
+- [[maps/VM and Hosting Map]]
 - [[operations/permissions]]
 - [[operations/agent infrastructure]]
 - [[operations/worktree isolation]]

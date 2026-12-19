@@ -5,6 +5,7 @@ Use this map for named agent systems, platforms, and productized harnesses. The 
 ## Systems
 
 - [[systems/AI co-scientist]]
+- [[systems/Agent Substrate]]
 - [[systems/AgentKit]]
 - [[systems/autoresearch]]
 - [[systems/Buzz]]
@@ -15,6 +16,8 @@ Use this map for named agent systems, platforms, and productized harnesses. The 
 - [[systems/Cursor Bugbot]]
 - [[systems/Cursor agents]]
 - [[systems/Google ADK]]
+- [[systems/Google AX]]
+- [[systems/HumanLayer]]
 - [[systems/OpenAI Agents SDK]]
 - [[systems/OpenHands]]
 - [[systems/Operator]]
@@ -42,6 +45,7 @@ Use this map for named agent systems, platforms, and productized harnesses. The 
 - [[maps/Multi-Agent Systems Map]]
 - [[maps/Long-Horizon Agents Map]]
 - [[maps/Production Infrastructure Map]]
+- [[maps/VM and Hosting Map]]
 - [[maps/Recent Agent Operating Concepts]]
 - [[maps/Evaluation Map]]
 - [[maps/Safety Map]]
